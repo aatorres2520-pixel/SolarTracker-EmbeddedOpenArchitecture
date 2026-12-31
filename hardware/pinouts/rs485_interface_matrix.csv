@@ -1,0 +1,8 @@
+﻿Node_or_Link,Node_ID_or_Endpoint,UART_or_Interface,Baud_Rate,Data_Format,Direction_Control,Physical_Link,Notes
+Central controller,0 (master),ESP32 UART2; RX GPIO16 / TX GPIO17,9600,8N1,GPIO21,Main two-wire RS485 trunk,Master polls addressed nodes.
+Environmental node,1,Nano hardware UART; RX D0 / TX D1,9600,8N1,D7,Main two-wire RS485 trunk,Single Nano acquires all three zones.
+Solar monitoring node,2,Nano hardware UART; RX D0 / TX D1,9600,8N1,D12,Main two-wire RS485 trunk,Reports one aggregated payload; local instrument ports are separate links.
+Extension template,3,Nano hardware UART; RX D0 / TX D1,9600,8N1,D7,Main two-wire RS485 trunk,Current sensor profile returns NO_SENSOR_PROFILE; master polling is disabled by default.
+Solar node to irradiance instrument,Local port,SoftwareSerial RX D2 / TX D3,4800,Modbus RTU,D8,Dedicated point-to-point RS485 link,Slave address 0x01; register 0x0000; one register.
+Solar node to illuminance instrument,Local port,SoftwareSerial RX D4 / TX D5,9600,Modbus RTU,D9,Dedicated point-to-point RS485 link,Slave address 0x01; register 0x0002; two registers.
+Solar node to wind instrument,Local port,SoftwareSerial RX D6 / TX D7,9600,Modbus RTU,D10,Dedicated point-to-point RS485 link,Slave address 0x02; register 0x0000; one register.

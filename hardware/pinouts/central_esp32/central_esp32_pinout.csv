@@ -1,0 +1,22 @@
+﻿Signal_ID,MCU_Pin,Direction,Connected_Module,Module_Terminal,Interface_or_Function,Firmware_Configuration,Electrical_or_Assembly_Notes,Status
+CEN-RS485-RX,GPIO16,Input,TTL-to-RS485 transceiver,RO,UART2 receive,RS485_RX_PIN=16; 9600 baud; SERIAL_8N1,Select a transceiver with a receiver output compatible with 3.3 V ESP32 logic.,Firmware-defined
+CEN-RS485-TX,GPIO17,Output,TTL-to-RS485 transceiver,DI,UART2 transmit,RS485_TX_PIN=17; 9600 baud; SERIAL_8N1,Connect to transceiver DI.,Firmware-defined
+CEN-RS485-DE-RE,GPIO21,Output,TTL-to-RS485 transceiver,DE and /RE tied together,Half-duplex direction control,RS485_DE_RE_PIN=21; HIGH=transmit; LOW=receive,Tie DE and /RE at the transceiver module when separate pins are exposed.,Firmware-defined
+CEN-SD-CS,GPIO22,Output,SPI microSD module,CS,SPI chip select,SD_CS_PIN=22,Use a reader and signal interface compatible with ESP32 3.3 V logic.,Firmware-defined
+CEN-SD-SCK,GPIO18,Output,SPI microSD module,SCK/CLK,VSPI clock,"SPI.begin(18,19,23,22)",SPI pin is explicitly initialized in main.cpp.,Firmware-defined
+CEN-SD-MISO,GPIO19,Input,SPI microSD module,MISO/DO,VSPI data to ESP32,"SPI.begin(18,19,23,22)",Reader output must not exceed ESP32 input voltage limits.,Firmware-defined
+CEN-SD-MOSI,GPIO23,Output,SPI microSD module,MOSI/DI,VSPI data from ESP32,"SPI.begin(18,19,23,22)",Reader input must accept 3.3 V logic.,Firmware-defined
+CEN-AZ-ENC-A,GPIO34,Input,Azimuth incremental encoder,Channel A,Pulse input / interrupt,AZ_ENCODER_A_PIN=34; RISING interrupt,GPIO34 is input-only and has no internal pull-up. Confirm encoder output topology and voltage.,Firmware-defined
+CEN-AZ-ENC-B,GPIO35,Input,Azimuth incremental encoder,Channel B,Direction sampling,AZ_ENCODER_B_PIN=35,GPIO35 is input-only and has no internal pull-up. Confirm encoder output topology and voltage.,Firmware-defined
+CEN-EL-ENC-A,GPIO36,Input,Elevation incremental encoder,Channel A,Pulse input / interrupt,EL_ENCODER_A_PIN=36; RISING interrupt,GPIO36 is input-only and has no internal pull-up. Confirm encoder output topology and voltage.,Firmware-defined
+CEN-EL-ENC-B,GPIO39,Input,Elevation incremental encoder,Channel B,Direction sampling,EL_ENCODER_B_PIN=39,GPIO39 is input-only and has no internal pull-up. Confirm encoder output topology and voltage.,Firmware-defined
+CEN-AZ-IN1,GPIO25,Output,Dual H-bridge module (L298N),IN1,Azimuth direction input 1,AZ_IN1_PIN=25,Channel A is assigned to azimuth.,Firmware-defined
+CEN-AZ-IN2,GPIO26,Output,Dual H-bridge module (L298N),IN2,Azimuth direction input 2,AZ_IN2_PIN=26,Channel A is assigned to azimuth.,Firmware-defined
+CEN-AZ-ENA,GPIO27,Output / PWM,Dual H-bridge module (L298N),ENA,Azimuth enable / speed command,AZ_ENABLE_PIN=27; PWM 20 kHz; 8-bit,Remove the ENA jumper if the selected module has one and PWM is driven externally.,Firmware-defined
+CEN-EL-IN3,GPIO13,Output,Dual H-bridge module (L298N),IN3,Elevation direction input 1,EL_IN1_PIN=13,Channel B is assigned to elevation.,Firmware-defined
+CEN-EL-IN4,GPIO14,Output,Dual H-bridge module (L298N),IN4,Elevation direction input 2,EL_IN2_PIN=14,Channel B is assigned to elevation.,Firmware-defined
+CEN-EL-ENB,GPIO4,Output / PWM,Dual H-bridge module (L298N),ENB,Elevation enable / speed command,EL_ENABLE_PIN=4; PWM 20 kHz; 8-bit,Remove the ENB jumper if the selected module has one and PWM is driven externally.,Firmware-defined
+CEN-AZ-LIMIT-MIN,GPIO32,Input,Azimuth lower-limit switch,NC contact to GND (reference wiring),Azimuth minimum travel limit,AZ_MIN_LIMIT_PIN=32; INPUT_PULLUP; active HIGH,The NC-to-GND connection is described in the draft hardware notes; verify the actual switch wiring and fail-safe behavior.,Firmware-defined pin; wiring to verify
+CEN-EL-LIMIT-MIN,GPIO33,Input,Elevation lower-limit switch,NC contact to GND (reference wiring),Elevation minimum travel limit,EL_MIN_LIMIT_PIN=33; INPUT_PULLUP; active HIGH,The NC-to-GND connection is described in the draft hardware notes; verify the actual switch wiring and fail-safe behavior.,Firmware-defined pin; wiring to verify
+CEN-AZ-LIMIT-MAX,Not assigned,—,Azimuth upper-limit switch,—,No hardware maximum switch configured,AZ_MAX_LIMIT_PIN=-1,Azimuth upper travel limit is enforced in software (0–360 deg) in the current firmware.,Not implemented in firmware
+CEN-EL-LIMIT-MAX,Not assigned,—,Elevation upper-limit switch,—,No hardware maximum switch configured,EL_MAX_LIMIT_PIN=-1,Elevation upper travel limit is enforced in software (0–90 deg) in the current firmware.,Not implemented in firmware

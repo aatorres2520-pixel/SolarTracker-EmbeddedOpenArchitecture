@@ -1,0 +1,14 @@
+{
+  "name": "RS485Protocol",
+  "version": "1.0.0",
+  "description": "Addressed half-duplex RS485 frame protocol for modular solar-tracker nodes",
+  "keywords": ["RS485", "Modbus CRC16", "embedded", "communication"],
+  "authors": [
+    {
+      "name": "Solar Tracker Open Architecture contributors"
+    }
+  ],
+  "frameworks": "arduino",
+  "platforms": "*",
+  "headers": "RS485Protocol.h"
+}

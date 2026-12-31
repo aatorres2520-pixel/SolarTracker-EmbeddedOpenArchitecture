@@ -1,0 +1,2629 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generado por Microsoft Visio, SVG Export ArqFisc.svg Page-9 -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events"
+		xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="11.7033in" height="11.5698in"
+		viewBox="0 0 842.64 833.024" xml:space="preserve" color-interpolation-filters="sRGB" class="st47">
+	<v:documentProperties v:langID="2058" v:metric="true" v:viewMarkup="false">
+		<v:userDefs>
+			<v:ud v:nameU="msvNoAutoConnect" v:val="VT0(1):26"/>
+		</v:userDefs>
+	</v:documentProperties>
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {fill:#ffffff;stroke:#bf9000;stroke-dasharray:5.25,3.75;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st2 {fill:#fff2cc;stroke:#bf9000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st3 {fill:#000000;font-family:Times New Roman;font-size:1.00001em;font-stretch:semi-expanded;font-weight:bold}
+		.st4 {fill:#ffffff;stroke:#789440;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st5 {fill:#ebf1df;stroke:#789440;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st6 {fill:#ffffff;stroke:#d8d8d8;stroke-dasharray:5.25,3.75;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st7 {fill:none}
+		.st8 {font-size:1em}
+		.st9 {fill:#ffffff}
+		.st10 {fill:#ffffff;stroke:#ab9ac0;stroke-dasharray:5.25,3.75;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st11 {fill:#eeeaf2;stroke:#ab9ac0;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st12 {fill:#ffffff;stroke:#205867;stroke-dasharray:5.25,3.75;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st13 {fill:#4bacc6;stroke:#205867;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st14 {fill:#ffffff;stroke:#4bacc6;stroke-dasharray:5.25,3.75;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st15 {fill:#dbeef3;stroke:#4bacc6;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st16 {fill:#fffbec;stroke:#bf9000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st17 {fill:#000000;font-family:Times New Roman;font-size:1.00001em}
+		.st18 {fill:#fec4be;stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st19 {fill:#fcebdd;stroke:#f59d56;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st20 {fill:#000000;font-family:Times New Roman;font-size:1.00001em;font-weight:bold}
+		.st21 {fill:#f7faf1;stroke:#d7e3bf;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st22 {fill:#f8f5fa;stroke:#ab9ac0;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st23 {fill:#dbeef3;stroke:#92cddc;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st24 {marker-end:url(#mrkr4-319);marker-start:url(#mrkr4-317);stroke:#0070c0;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st25 {fill:#0070c0;fill-opacity:1;stroke:#0070c0;stroke-opacity:1;stroke-width:0.22935779816514}
+		.st26 {marker-end:url(#mrkr4-319);stroke:#0070c0;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st27 {marker-end:url(#mrkr4-365);marker-start:url(#mrkr4-363);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st28 {fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.22935779816514}
+		.st29 {marker-end:url(#mrkr4-371);stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st30 {fill:#ee0000;fill-opacity:1;stroke:#ee0000;stroke-opacity:1;stroke-width:0.22935779816514}
+		.st31 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:7.2}
+		.st32 {fill:#ee0000;font-family:Times New Roman;font-size:0.499992em}
+		.st33 {fill:#ee0000;font-family:Times New Roman;font-size:0.499992em;font-weight:bold}
+		.st34 {fill:#ffffff;stroke:none;stroke-linecap:butt}
+		.st35 {fill:#0070c0;font-family:Times New Roman;font-size:0.499992em;font-weight:bold}
+		.st36 {marker-start:url(#mrkr4-317);stroke:#0070c0;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st37 {fill:#dde2cd;stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st38 {fill:#ee0000;font-family:Times New Roman;font-size:0.666664em;font-weight:bold}
+		.st39 {fill:#dde2cd;stroke:#336699;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st40 {fill:#336699;font-family:Times New Roman;font-size:0.666664em;font-weight:bold}
+		.st41 {fill:#000000;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st42 {marker-start:url(#mrkr4-536);stroke:#ee0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st43 {marker-end:url(#mrkr5-549);marker-start:url(#mrkr5-547);stroke:#0070c0;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st44 {fill:#0070c0;font-family:Times New Roman;font-size:0.499992em}
+		.st45 {fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st46 {fill:#0066ff;font-family:Times New Roman;font-size:1.5em;font-weight:bold}
+		.st47 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient id="grad0-11" x1="0" y1="0" x2="1" y2="0" gradientTransform="rotate(90 0.5 0.5)">
+			<stop offset="0.01" stop-color="#ffffff" stop-opacity="1"/>
+			<stop offset="0.5" stop-color="#fefefe" stop-opacity="1"/>
+			<stop offset="1" stop-color="#ffffff" stop-opacity="1"/>
+		</linearGradient>
+	</defs>
+	<defs id="Markers">
+		<g id="lend4">
+			<path d="M 2 1 L 0 0 L 2 -1 L 2 1 " style="stroke:none"/>
+		</g>
+		<marker id="mrkr4-317" class="st25" v:arrowType="4" v:arrowSize="2" v:setback="8.24" refX="8.24" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend4" transform="scale(4.36) "/>
+		</marker>
+		<marker id="mrkr4-319" class="st25" v:arrowType="4" v:arrowSize="2" v:setback="8.72" refX="-8.72" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend4" transform="scale(-4.36,-4.36) "/>
+		</marker>
+		<marker id="mrkr4-363" class="st28" v:arrowType="4" v:arrowSize="2" v:setback="8.24" refX="8.24" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend4" transform="scale(4.36) "/>
+		</marker>
+		<marker id="mrkr4-365" class="st28" v:arrowType="4" v:arrowSize="2" v:setback="8.72" refX="-8.72" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend4" transform="scale(-4.36,-4.36) "/>
+		</marker>
+		<marker id="mrkr4-371" class="st30" v:arrowType="4" v:arrowSize="2" v:setback="8.72" refX="-8.72" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend4" transform="scale(-4.36,-4.36) "/>
+		</marker>
+		<marker id="mrkr4-536" class="st30" v:arrowType="4" v:arrowSize="2" v:setback="8.24" refX="8.24" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend4" transform="scale(4.36) "/>
+		</marker>
+		<g id="lend5">
+			<path d="M 2 1 L 0 0 L 1.98117 -0.993387 C 1.67173 -0.364515 1.67301 0.372641 1.98465 1.00043 " style="stroke:none"/>
+		</g>
+		<marker id="mrkr5-547" class="st25" v:arrowType="5" v:arrowSize="2" v:setback="7.15" refX="7.15" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend5" transform="scale(4.36) "/>
+		</marker>
+		<marker id="mrkr5-549" class="st25" v:arrowType="5" v:arrowSize="2" v:setback="7.63" refX="-7.63" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend5" transform="scale(-4.36,-4.36) "/>
+		</marker>
+	</defs>
+	<g v:mID="14" v:index="9" v:groupContext="foregroundPage">
+		<title>Página-9</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="8.50394"
+				v:shadowOffsetY="-8.50394"/>
+		<v:layer v:name="Contenedor" v:index="0"/>
+		<v:layer v:name="Conector" v:index="1"/>
+		<g id="group6-1" transform="translate(140.729,-611.161)" v:mID="6" v:groupContext="group" v:layerMember="0">
+			<v:userDefs>
+				<v:ud v:nameU="msvShapeCategories" v:prompt="" v:val="VT4(ContainerStyleDefaults)"/>
+				<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Container)"/>
+				<v:ud v:nameU="msvSDContainerMargin" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+				<v:ud v:nameU="msvSDContainerResize" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDContainerLocked" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoHighlight" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoRibbon" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerStyle" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="msvSDContainerStyleCount" v:prompt="" v:val="VT0(14):26"/>
+				<v:ud v:nameU="msvSDContainerRequiredCategories" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="msvSDContainerExcludedCategories" v:prompt="" v:val="VT4(DoNotContain)"/>
+				<v:ud v:nameU="msvSDHeadingStyle" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDHeadingStyleCount" v:prompt="" v:val="VT0(4):26"/>
+				<v:ud v:nameU="HeadingSide" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingSpan" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingAlign" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="RTL" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="FnForceContrast" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="HColor1" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="HColor2" v:prompt="" v:val="VT5(#fefefe)"/>
+				<v:ud v:nameU="HColor3" v:prompt="" v:val="VT5(#e9e9e9)"/>
+				<v:ud v:nameU="HColor4" v:prompt="" v:val="VT5(#efefef)"/>
+				<v:ud v:nameU="BColor1" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="BColor2" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="LineColor" v:prompt="" v:val="VT5(#d5d5d5)"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="Embellishment" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="visMasterStencil" v:prompt="" v:val="VT4(SDCONT_M.vssx)"/>
+			</v:userDefs>
+			<title>Clásico.9</title>
+			<g id="group7-2" v:mID="7" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(2):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Corner6" v:prompt="" v:val="VT0(0.19685039370079):24"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="BackFillColor" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="BackLineColor" v:prompt="" v:val="VT5(#1f477d)"/>
+					<v:ud v:nameU="DarkerColor" v:prompt="" v:val="VT5(#1f477d)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT5(#ffffff)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+				</v:userDefs>
+				<title>Hoja.7</title>
+				<g id="shape8-3" v:mID="8" v:groupContext="shape" v:layerMember="0" transform="translate(2.83465,2.83465)">
+					<title>Hoja.8</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(2):26"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="OffsetX10" v:prompt="" v:val="VT0(0.039370078740157):24"/>
+						<v:ud v:nameU="OffsetY10" v:prompt="" v:val="VT0(-0.039370078740157):24"/>
+						<v:ud v:nameU="BackFillColor" v:prompt="" v:val="VT5(#96afcf)"/>
+						<v:ud v:nameU="BackLineColor" v:prompt="" v:val="VT5(#1f477d)"/>
+						<v:ud v:nameU="DarkerColor" v:prompt="" v:val="VT5(#1f477d)"/>
+					</v:userDefs>
+				</g>
+				<g id="shape7-5" v:mID="7" v:groupContext="groupContent" v:layerMember="0">
+					<path d="M0 833.02 L107.54 833.02 L215.07 833.02 L215.07 728.47 L107.54 728.47 L0 728.47 L0 833.02 Z"
+							class="st1"/>
+				</g>
+			</g>
+			<g id="group9-7" transform="translate(0,-79.0393)" v:mID="9" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Heading)"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(2):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Inset" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsideRadius" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsetXInt" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="HTxtMargin" v:prompt="" v:val="VT0(0.059055118110236):24"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="SquareCorners7" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Offset" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Rounding8" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+					<v:ud v:nameU="InsetX9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="InsetY9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY11" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Width12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="msvSDContainerHeadingEdge" v:prompt="" v:val="VT4(Bottom)"/>
+					<v:ud v:nameU="HLineVisible" v:prompt="" v:val="VT0(1):5"/>
+					<v:ud v:nameU="HFillVisible" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT5(#ffffff)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#ffffff)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(2.987114750077):1"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.987114750077):1"/>
+				</v:userDefs>
+				<title>Hoja.9</title>
+				<desc>Solar Tracking System</desc>
+				<g id="shape10-8" v:mID="10" v:groupContext="shape" v:layerMember="0">
+					<title>Hoja.10</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(2):26"/>
+						<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+						<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+						<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+						<v:ud v:nameU="BowHeight7" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+						<v:ud v:nameU="Offset7" v:prompt="" v:val="VT0(0.0052083333333333):3"/>
+						<v:ud v:nameU="AnchorPt7" v:prompt="" v:val="VT0(0.64439796587927):24"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.987114750077):1"/>
+						<v:ud v:nameU="Offset7" v:prompt="" v:val="VT0(0.0069444444444444):3"/>
+						<v:ud v:nameU="AnchorPt7" v:prompt="" v:val="VT0(0.64266185476815):24"/>
+					</v:userDefs>
+				</g>
+				<g id="shape9-12" v:mID="9" v:groupContext="groupContent" v:layerMember="0">
+					<v:textBlock v:margins="rect(4,6,4,6)" v:tabSpace="42.5197"/>
+					<v:textRect cx="107.536" cy="820.268" width="215.08" height="25.5118"/>
+					<path d="M0 833.02 L215.07 833.02 L215.07 807.51 L107.54 807.51 L0 807.51 L0 833.02 Z" class="st2"/>
+					<text x="43" y="823.87" class="st3" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Solar Tracking System</text>				</g>
+			</g>
+		</g>
+		<g id="group11-15" transform="translate(393.116,-349.207)" v:mID="11" v:groupContext="group" v:layerMember="0">
+			<v:userDefs>
+				<v:ud v:nameU="msvShapeCategories" v:prompt="" v:val="VT4(ContainerStyleDefaults)"/>
+				<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Container)"/>
+				<v:ud v:nameU="msvSDContainerMargin" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+				<v:ud v:nameU="msvSDContainerResize" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDContainerLocked" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoHighlight" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoRibbon" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerStyle" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="msvSDContainerStyleCount" v:prompt="" v:val="VT0(14):26"/>
+				<v:ud v:nameU="msvSDContainerRequiredCategories" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="msvSDContainerExcludedCategories" v:prompt="" v:val="VT4(DoNotContain)"/>
+				<v:ud v:nameU="msvSDHeadingStyle" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDHeadingStyleCount" v:prompt="" v:val="VT0(4):26"/>
+				<v:ud v:nameU="HeadingSide" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingSpan" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingAlign" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="RTL" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="FnForceContrast" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="HColor1" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="HColor2" v:prompt="" v:val="VT5(#fefefe)"/>
+				<v:ud v:nameU="HColor3" v:prompt="" v:val="VT5(#e9e9e9)"/>
+				<v:ud v:nameU="HColor4" v:prompt="" v:val="VT5(#efefef)"/>
+				<v:ud v:nameU="BColor1" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="BColor2" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="LineColor" v:prompt="" v:val="VT5(#d5d5d5)"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="Embellishment" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="visMasterStencil" v:prompt="" v:val="VT4(SDCONT_M.vssx)"/>
+			</v:userDefs>
+			<title>Clásico.173</title>
+			<g id="group12-16" v:mID="12" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(2):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Corner6" v:prompt="" v:val="VT0(0.19685039370079):24"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="BackFillColor" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="BackLineColor" v:prompt="" v:val="VT5(#1f477d)"/>
+					<v:ud v:nameU="DarkerColor" v:prompt="" v:val="VT5(#1f477d)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT5(#ffffff)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+				</v:userDefs>
+				<title>Hoja.12</title>
+				<g id="shape13-17" v:mID="13" v:groupContext="shape" v:layerMember="0" transform="translate(2.83465,2.83465)">
+					<title>Hoja.13</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(2):26"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="OffsetX10" v:prompt="" v:val="VT0(0.039370078740157):24"/>
+						<v:ud v:nameU="OffsetY10" v:prompt="" v:val="VT0(-0.039370078740157):24"/>
+						<v:ud v:nameU="BackFillColor" v:prompt="" v:val="VT5(#96afcf)"/>
+						<v:ud v:nameU="BackLineColor" v:prompt="" v:val="VT5(#1f477d)"/>
+						<v:ud v:nameU="DarkerColor" v:prompt="" v:val="VT5(#1f477d)"/>
+					</v:userDefs>
+				</g>
+				<g id="shape12-19" v:mID="12" v:groupContext="groupContent" v:layerMember="0">
+					<path d="M0 833.02 L195.59 833.02 L391.18 833.02 L391.18 454.67 L195.59 454.67 L0 454.67 L0 833.02 Z"
+							class="st4"/>
+				</g>
+			</g>
+			<g id="group14-21" transform="translate(0,-352.84)" v:mID="14" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Heading)"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(2):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Inset" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsideRadius" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsetXInt" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="HTxtMargin" v:prompt="" v:val="VT0(0.059055118110236):24"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="SquareCorners7" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Offset" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Rounding8" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+					<v:ud v:nameU="InsetX9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="InsetY9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY11" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Width12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="msvSDContainerHeadingEdge" v:prompt="" v:val="VT4(Bottom)"/>
+					<v:ud v:nameU="HLineVisible" v:prompt="" v:val="VT0(1):5"/>
+					<v:ud v:nameU="HFillVisible" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT5(#ffffff)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#ffffff)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(5.4330705177827):1"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(5.4330705177827):1"/>
+				</v:userDefs>
+				<title>Hoja.14</title>
+				<desc>Environmental monitoring system</desc>
+				<g id="shape15-22" v:mID="15" v:groupContext="shape" v:layerMember="0">
+					<title>Hoja.15</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(2):26"/>
+						<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+						<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+						<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+						<v:ud v:nameU="BowHeight7" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+						<v:ud v:nameU="Offset7" v:prompt="" v:val="VT0(0.0052083333333333):3"/>
+						<v:ud v:nameU="AnchorPt7" v:prompt="" v:val="VT0(0.64439796587927):24"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(5.4330705177827):1"/>
+					</v:userDefs>
+				</g>
+				<g id="shape14-25" v:mID="14" v:groupContext="groupContent" v:layerMember="0">
+					<v:textBlock v:margins="rect(4,6,4,6)" v:tabSpace="42.5197"/>
+					<v:textRect cx="195.591" cy="820.268" width="391.19" height="25.5118"/>
+					<path d="M0 833.02 L391.18 833.02 L391.18 807.51 L195.59 807.51 L0 807.51 L0 833.02 Z" class="st5"/>
+					<text x="99.16" y="823.87" class="st3" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Environmental monitoring system</text>				</g>
+			</g>
+		</g>
+		<g id="group16-28" transform="translate(536.953,-376.142)" v:mID="16" v:groupContext="group" v:layerMember="0">
+			<v:userDefs>
+				<v:ud v:nameU="msvShapeCategories" v:prompt="" v:val="VT4(ContainerStyleDefaults)"/>
+				<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Container)"/>
+				<v:ud v:nameU="msvSDContainerMargin" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+				<v:ud v:nameU="msvSDContainerResize" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDContainerLocked" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoHighlight" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoRibbon" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerStyle" v:prompt="" v:val="VT0(7):26"/>
+				<v:ud v:nameU="msvSDContainerStyleCount" v:prompt="" v:val="VT0(14):26"/>
+				<v:ud v:nameU="msvSDContainerRequiredCategories" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="msvSDContainerExcludedCategories" v:prompt="" v:val="VT4(DoNotContain)"/>
+				<v:ud v:nameU="msvSDHeadingStyle" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDHeadingStyleCount" v:prompt="" v:val="VT0(4):26"/>
+				<v:ud v:nameU="HeadingSide" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingSpan" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingAlign" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="RTL" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="FnForceContrast" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#96afcf)"/>
+				<v:ud v:nameU="HColor1" v:prompt="" v:val="VT5(#e0e8f1)"/>
+				<v:ud v:nameU="HColor2" v:prompt="" v:val="VT5(#b4c6dc)"/>
+				<v:ud v:nameU="HColor3" v:prompt="" v:val="VT5(#89a6c9)"/>
+				<v:ud v:nameU="HColor4" v:prompt="" v:val="VT5(#b7cde8)"/>
+				<v:ud v:nameU="BColor1" v:prompt="" v:val="VT5(#eff3f8)"/>
+				<v:ud v:nameU="BColor2" v:prompt="" v:val="VT5(#e0e8f1)"/>
+				<v:ud v:nameU="LineColor" v:prompt="" v:val="VT5(#5b84b5)"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="Embellishment" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="visMasterStencil" v:prompt="" v:val="VT4(SDCONT_M.vssx)"/>
+			</v:userDefs>
+			<title>Pancarta.187</title>
+			<g id="group17-29" v:mID="17" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Corner6" v:prompt="" v:val="VT0(0.19685039370079):24"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT5(#e0e8f1)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT5(#eff3f8)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#e0e8f1)"/>
+				</v:userDefs>
+				<title>Hoja.17</title>
+				<g id="shape18-30" v:mID="18" v:groupContext="shape" v:layerMember="0" transform="translate(2.83465,2.83465)">
+					<title>Hoja.18</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="OffsetX10" v:prompt="" v:val="VT0(0.039370078740157):24"/>
+						<v:ud v:nameU="OffsetY10" v:prompt="" v:val="VT0(-0.039370078740157):24"/>
+					</v:userDefs>
+				</g>
+				<g id="shape17-32" v:mID="17" v:groupContext="groupContent" v:layerMember="0">
+					<path d="M0 833.02 L47.42 833.02 L94.84 833.02 L94.84 628.49 L47.42 628.49 L0 628.49 L0 833.02 Z" class="st6"/>
+				</g>
+			</g>
+			<g id="group19-34" transform="translate(0,-149.263)" v:mID="19" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Heading)"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Inset" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsideRadius" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsetXInt" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="HTxtMargin" v:prompt="" v:val="VT0(0.059055118110236):24"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="SquareCorners7" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Offset" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Rounding8" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+					<v:ud v:nameU="InsetX9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="InsetY9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY11" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Width12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="msvSDContainerHeadingEdge" v:prompt="" v:val="VT4(Bottom)"/>
+					<v:ud v:nameU="HLineVisible" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="HFillVisible" v:prompt="" v:val="VT0(1):5"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(1.3172277266898):1"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(1.3172277266898):1"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(0):26"/>
+				</v:userDefs>
+				<title>Hoja.19</title>
+				<desc>Cabinet monitoring module</desc>
+				<g id="shape20-35" v:mID="20" v:groupContext="shape" v:layerMember="0" transform="translate(0,12.3809)">
+					<title>Hoja.20</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+						<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+						<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+						<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+						<v:ud v:nameU="BowHeight7" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+						<v:ud v:nameU="Offset7" v:prompt="" v:val="VT0(0.0052083333333333):3"/>
+						<v:ud v:nameU="AnchorPt7" v:prompt="" v:val="VT0(0.49676017060367):24"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(1.3172277266898):1"/>
+						<v:ud v:nameU="AnchorPt7" v:prompt="" v:val="VT0(0.91014599737533):24"/>
+					</v:userDefs>
+					<path d="M0.38 833.02 A134.383 134.383 0 0 1 94.47 833.02 L94.47 828.77 A134.383 134.383 -180 0 0 0.37 828.77
+								 L0.37 833.02 Z" class="st7"/>
+				</g>
+				<g id="shape19-38" v:mID="19" v:groupContext="groupContent" v:layerMember="0">
+					<v:textBlock v:margins="rect(4,6,4,6)" v:tabSpace="42.5197"/>
+					<v:textRect cx="47.4202" cy="805.386" width="94.85" height="55.2756"/>
+					<path d="M-0 841.53 A136.466 136.466 0 0 1 94.84 841.53 L94.84 777.75 L0 777.75 L0 841.53 Z" class="st7"/>
+					<text x="25.05" y="794.59" class="st3" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Cabinet <tspan
+								x="15.89" dy="1.2em" class="st8">monitoring </tspan><tspan x="26.52" dy="1.2em" class="st8">module</tspan></text>				</g>
+			</g>
+		</g>
+		<g id="group21-44" transform="translate(420.184,-375.501)" v:mID="21" v:groupContext="group" v:layerMember="0">
+			<v:userDefs>
+				<v:ud v:nameU="msvShapeCategories" v:prompt="" v:val="VT4(ContainerStyleDefaults)"/>
+				<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Container)"/>
+				<v:ud v:nameU="msvSDContainerMargin" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+				<v:ud v:nameU="msvSDContainerResize" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDContainerLocked" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoHighlight" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoRibbon" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerStyle" v:prompt="" v:val="VT0(7):26"/>
+				<v:ud v:nameU="msvSDContainerStyleCount" v:prompt="" v:val="VT0(14):26"/>
+				<v:ud v:nameU="msvSDContainerRequiredCategories" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="msvSDContainerExcludedCategories" v:prompt="" v:val="VT4(DoNotContain)"/>
+				<v:ud v:nameU="msvSDHeadingStyle" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDHeadingStyleCount" v:prompt="" v:val="VT0(4):26"/>
+				<v:ud v:nameU="HeadingSide" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingSpan" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingAlign" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="RTL" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="FnForceContrast" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#96afcf)"/>
+				<v:ud v:nameU="HColor1" v:prompt="" v:val="VT5(#e0e8f1)"/>
+				<v:ud v:nameU="HColor2" v:prompt="" v:val="VT5(#b4c6dc)"/>
+				<v:ud v:nameU="HColor3" v:prompt="" v:val="VT5(#89a6c9)"/>
+				<v:ud v:nameU="HColor4" v:prompt="" v:val="VT5(#b7cde8)"/>
+				<v:ud v:nameU="BColor1" v:prompt="" v:val="VT5(#eff3f8)"/>
+				<v:ud v:nameU="BColor2" v:prompt="" v:val="VT5(#e0e8f1)"/>
+				<v:ud v:nameU="LineColor" v:prompt="" v:val="VT5(#5b84b5)"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="Embellishment" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="visMasterStencil" v:prompt="" v:val="VT4(SDCONT_M.vssx)"/>
+			</v:userDefs>
+			<title>Pancarta.210</title>
+			<g id="group22-45" v:mID="22" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Corner6" v:prompt="" v:val="VT0(0.19685039370079):24"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT5(#e0e8f1)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT5(#eff3f8)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#e0e8f1)"/>
+				</v:userDefs>
+				<title>Hoja.22</title>
+				<g id="shape23-46" v:mID="23" v:groupContext="shape" v:layerMember="0" transform="translate(2.83465,2.83465)">
+					<title>Hoja.23</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="OffsetX10" v:prompt="" v:val="VT0(0.039370078740157):24"/>
+						<v:ud v:nameU="OffsetY10" v:prompt="" v:val="VT0(-0.039370078740157):24"/>
+					</v:userDefs>
+				</g>
+				<g id="shape22-48" v:mID="22" v:groupContext="groupContent" v:layerMember="0">
+					<path d="M0 833.02 L47.42 833.02 L94.84 833.02 L94.84 627.84 L47.42 627.84 L0 627.84 L0 833.02 Z" class="st6"/>
+				</g>
+			</g>
+			<g id="group24-50" transform="translate(0,-149.904)" v:mID="24" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Heading)"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Inset" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsideRadius" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsetXInt" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="HTxtMargin" v:prompt="" v:val="VT0(0.059055118110236):24"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="SquareCorners7" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Offset" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Rounding8" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+					<v:ud v:nameU="InsetX9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="InsetY9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY11" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Width12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="msvSDContainerHeadingEdge" v:prompt="" v:val="VT4(Bottom)"/>
+					<v:ud v:nameU="HLineVisible" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="HFillVisible" v:prompt="" v:val="VT0(1):5"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(1.3172277266898):1"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(1.3172277266898):1"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(0):26"/>
+				</v:userDefs>
+				<title>Hoja.24</title>
+				<desc>Environmental monitoring module</desc>
+				<g id="shape25-51" v:mID="25" v:groupContext="shape" v:layerMember="0" transform="translate(0,12.3809)">
+					<title>Hoja.25</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+						<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+						<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+						<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+						<v:ud v:nameU="BowHeight7" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+						<v:ud v:nameU="Offset7" v:prompt="" v:val="VT0(0.0052083333333333):3"/>
+						<v:ud v:nameU="AnchorPt7" v:prompt="" v:val="VT0(0.49676017060367):24"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(1.3172277266898):1"/>
+						<v:ud v:nameU="AnchorPt7" v:prompt="" v:val="VT0(0.91014599737533):24"/>
+					</v:userDefs>
+					<path d="M0.37 833.02 A134.383 134.383 0 0 1 94.47 833.02 L94.47 828.77 A134.383 134.383 -180 0 0 0.37 828.77
+								 L0.37 833.02 Z" class="st7"/>
+				</g>
+				<g id="shape24-54" v:mID="24" v:groupContext="groupContent" v:layerMember="0">
+					<v:textBlock v:margins="rect(4,6,4,6)" v:tabSpace="42.5197"/>
+					<v:textRect cx="47.4202" cy="805.386" width="94.85" height="55.2756"/>
+					<path d="M-0 841.53 A136.466 136.466 0 0 1 94.84 841.53 L94.84 777.75 L0 777.75 L0 841.53 Z" class="st7"/>
+					<text x="6.72" y="794.59" class="st3" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Environmenta<tspan
+								x="12.4" dy="1.2em" class="st8">l monitoring </tspan><tspan x="26.52" dy="1.2em" class="st8">module</tspan></text>				</g>
+			</g>
+		</g>
+		<g id="group26-60" transform="translate(659.704,-372.852)" v:mID="26" v:groupContext="group" v:layerMember="0">
+			<v:userDefs>
+				<v:ud v:nameU="msvShapeCategories" v:prompt="" v:val="VT4(ContainerStyleDefaults)"/>
+				<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Container)"/>
+				<v:ud v:nameU="msvSDContainerMargin" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+				<v:ud v:nameU="msvSDContainerResize" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDContainerLocked" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoHighlight" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoRibbon" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerStyle" v:prompt="" v:val="VT0(7):26"/>
+				<v:ud v:nameU="msvSDContainerStyleCount" v:prompt="" v:val="VT0(14):26"/>
+				<v:ud v:nameU="msvSDContainerRequiredCategories" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="msvSDContainerExcludedCategories" v:prompt="" v:val="VT4(DoNotContain)"/>
+				<v:ud v:nameU="msvSDHeadingStyle" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDHeadingStyleCount" v:prompt="" v:val="VT0(4):26"/>
+				<v:ud v:nameU="HeadingSide" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingSpan" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingAlign" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="RTL" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="FnForceContrast" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#96afcf)"/>
+				<v:ud v:nameU="HColor1" v:prompt="" v:val="VT5(#e0e8f1)"/>
+				<v:ud v:nameU="HColor2" v:prompt="" v:val="VT5(#b4c6dc)"/>
+				<v:ud v:nameU="HColor3" v:prompt="" v:val="VT5(#89a6c9)"/>
+				<v:ud v:nameU="HColor4" v:prompt="" v:val="VT5(#b7cde8)"/>
+				<v:ud v:nameU="BColor1" v:prompt="" v:val="VT5(#eff3f8)"/>
+				<v:ud v:nameU="BColor2" v:prompt="" v:val="VT5(#e0e8f1)"/>
+				<v:ud v:nameU="LineColor" v:prompt="" v:val="VT5(#5b84b5)"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="Embellishment" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="visMasterStencil" v:prompt="" v:val="VT4(SDCONT_M.vssx)"/>
+			</v:userDefs>
+			<title>Pancarta.217</title>
+			<g id="group27-61" v:mID="27" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Corner6" v:prompt="" v:val="VT0(0.19685039370079):24"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT5(#e0e8f1)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT5(#eff3f8)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#e0e8f1)"/>
+				</v:userDefs>
+				<title>Hoja.27</title>
+				<g id="shape28-62" v:mID="28" v:groupContext="shape" v:layerMember="0" transform="translate(2.83465,2.83465)">
+					<title>Hoja.28</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="OffsetX10" v:prompt="" v:val="VT0(0.039370078740157):24"/>
+						<v:ud v:nameU="OffsetY10" v:prompt="" v:val="VT0(-0.039370078740157):24"/>
+					</v:userDefs>
+				</g>
+				<g id="shape27-64" v:mID="27" v:groupContext="groupContent" v:layerMember="0">
+					<path d="M0 833.02 L51.46 833.02 L102.92 833.02 L102.92 623.03 L51.46 623.03 L0 623.03 L0 833.02 Z" class="st6"/>
+				</g>
+			</g>
+			<g id="group29-66" transform="translate(0,-171.722)" v:mID="29" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Heading)"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Inset" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsideRadius" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsetXInt" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="HTxtMargin" v:prompt="" v:val="VT0(0.059055118110236):24"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="SquareCorners7" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Offset" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Rounding8" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+					<v:ud v:nameU="InsetX9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="InsetY9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY11" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Width12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="msvSDContainerHeadingEdge" v:prompt="" v:val="VT4(Bottom)"/>
+					<v:ud v:nameU="HLineVisible" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="HFillVisible" v:prompt="" v:val="VT0(1):5"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(1.42943232872):1"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(1.42943232872):1"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(0):26"/>
+				</v:userDefs>
+				<title>Hoja.29</title>
+				<desc>PV monitoring module</desc>
+				<g id="shape30-67" v:mID="30" v:groupContext="shape" v:layerMember="0" transform="translate(0,12.3809)">
+					<title>Hoja.30</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+						<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+						<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+						<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+						<v:ud v:nameU="BowHeight7" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+						<v:ud v:nameU="Offset7" v:prompt="" v:val="VT0(0.0052083333333333):3"/>
+						<v:ud v:nameU="AnchorPt7" v:prompt="" v:val="VT0(0.49676017060367):24"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(1.42943232872):1"/>
+						<v:ud v:nameU="AnchorPt7" v:prompt="" v:val="VT0(0.67392552493438):24"/>
+					</v:userDefs>
+					<path d="M0.37 833.02 A157.689 157.689 0 0 1 102.54 833.02 L102.54 828.77 A157.689 157.689 -180 0 0 0.37 828.77
+								 L0.37 833.02 Z" class="st7"/>
+				</g>
+				<g id="shape29-70" v:mID="29" v:groupContext="groupContent" v:layerMember="0">
+					<v:textBlock v:margins="rect(4,6,4,6)" v:tabSpace="42.5197"/>
+					<v:textRect cx="51.4596" cy="813.89" width="102.92" height="38.2677"/>
+					<path d="M-0 841.53 A159.95 159.95 0 0 1 102.92 841.53 L102.92 794.76 L0 794.76 L0 841.53 Z" class="st7"/>
+					<text x="9.48" y="810.29" class="st3" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>PV monitoring <tspan
+								x="30.56" dy="1.2em" class="st8">module</tspan></text>				</g>
+			</g>
+		</g>
+		<g id="group31-75" transform="translate(428.549,-594.404)" v:mID="31" v:groupContext="group" v:layerMember="0">
+			<v:userDefs>
+				<v:ud v:nameU="msvShapeCategories" v:prompt="" v:val="VT4(ContainerStyleDefaults)"/>
+				<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Container)"/>
+				<v:ud v:nameU="msvSDContainerMargin" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+				<v:ud v:nameU="msvSDContainerResize" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDContainerLocked" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoHighlight" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoRibbon" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerStyle" v:prompt="" v:val="VT0(7):26"/>
+				<v:ud v:nameU="msvSDContainerStyleCount" v:prompt="" v:val="VT0(14):26"/>
+				<v:ud v:nameU="msvSDContainerRequiredCategories" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="msvSDContainerExcludedCategories" v:prompt="" v:val="VT4(DoNotContain)"/>
+				<v:ud v:nameU="msvSDHeadingStyle" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDHeadingStyleCount" v:prompt="" v:val="VT0(4):26"/>
+				<v:ud v:nameU="HeadingSide" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingSpan" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingAlign" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="RTL" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="FnForceContrast" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#96afcf)"/>
+				<v:ud v:nameU="HColor1" v:prompt="" v:val="VT5(#e0e8f1)"/>
+				<v:ud v:nameU="HColor2" v:prompt="" v:val="VT5(#b4c6dc)"/>
+				<v:ud v:nameU="HColor3" v:prompt="" v:val="VT5(#89a6c9)"/>
+				<v:ud v:nameU="HColor4" v:prompt="" v:val="VT5(#b7cde8)"/>
+				<v:ud v:nameU="BColor1" v:prompt="" v:val="VT5(#eff3f8)"/>
+				<v:ud v:nameU="BColor2" v:prompt="" v:val="VT5(#e0e8f1)"/>
+				<v:ud v:nameU="LineColor" v:prompt="" v:val="VT5(#5b84b5)"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="Embellishment" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="visMasterStencil" v:prompt="" v:val="VT4(SDCONT_M.vssx)"/>
+			</v:userDefs>
+			<title>Pancarta.238</title>
+			<g id="group32-76" v:mID="32" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Corner6" v:prompt="" v:val="VT0(0.19685039370079):24"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT5(#e0e8f1)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT5(#eff3f8)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#e0e8f1)"/>
+				</v:userDefs>
+				<title>Hoja.32</title>
+				<g id="shape33-77" v:mID="33" v:groupContext="shape" v:layerMember="0" transform="translate(2.83465,2.83465)">
+					<title>Hoja.33</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="OffsetX10" v:prompt="" v:val="VT0(0.039370078740157):24"/>
+						<v:ud v:nameU="OffsetY10" v:prompt="" v:val="VT0(-0.039370078740157):24"/>
+					</v:userDefs>
+				</g>
+				<g id="shape32-79" v:mID="32" v:groupContext="groupContent" v:layerMember="0">
+					<path d="M0 833.02 L166.54 833.02 L333.07 833.02 L333.07 733.89 L166.54 733.89 L0 733.89 L0 833.02 Z"
+							class="st6"/>
+				</g>
+			</g>
+			<g id="group34-81" transform="translate(0,-73.6272)" v:mID="34" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Heading)"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Inset" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsideRadius" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsetXInt" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="HTxtMargin" v:prompt="" v:val="VT0(0.059055118110236):24"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="SquareCorners7" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Offset" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Rounding8" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+					<v:ud v:nameU="InsetX9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="InsetY9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY11" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Width12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="msvSDContainerHeadingEdge" v:prompt="" v:val="VT4(Bottom)"/>
+					<v:ud v:nameU="HLineVisible" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="HFillVisible" v:prompt="" v:val="VT0(1):5"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(4.6259844128587):1"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(4.6259844128587):1"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(0):26"/>
+				</v:userDefs>
+				<title>Hoja.34</title>
+				<desc>Processing Module</desc>
+				<g id="shape35-82" v:mID="35" v:groupContext="shape" v:layerMember="0" transform="translate(0,12.3809)">
+					<title>Hoja.35</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+						<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+						<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+						<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+						<v:ud v:nameU="BowHeight7" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+						<v:ud v:nameU="Offset7" v:prompt="" v:val="VT0(0.0052083333333333):3"/>
+						<v:ud v:nameU="AnchorPt7" v:prompt="" v:val="VT0(0.49676017060367):24"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(4.6259844128587):1"/>
+					</v:userDefs>
+					<path d="M0.38 833.02 A1627.58 1627.58 0 0 1 332.7 833.02 L332.7 828.77 A1627.58 1627.58 -180 0 0 0.37 828.77
+								 L0.37 833.02 Z" class="st9"/>
+				</g>
+				<g id="shape34-85" v:mID="34" v:groupContext="groupContent" v:layerMember="0">
+					<v:textBlock v:margins="rect(4,6,4,6)" v:tabSpace="42.5197"/>
+					<v:textRect cx="166.535" cy="820.268" width="333.08" height="25.5118"/>
+					<path d="M0 841.53 A1634.91 1634.91 0 0 1 333.07 841.53 L333.07 807.51 L0 807.51 L0 841.53 Z" class="st7"/>
+					<text x="113.19" y="823.87" class="st3" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Processing Module</text>				</g>
+			</g>
+		</g>
+		<g id="group36-89" transform="translate(120.029,-30.9812)" v:mID="36" v:groupContext="group" v:layerMember="0">
+			<v:userDefs>
+				<v:ud v:nameU="msvShapeCategories" v:prompt="" v:val="VT4(ContainerStyleDefaults)"/>
+				<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Container)"/>
+				<v:ud v:nameU="msvSDContainerMargin" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+				<v:ud v:nameU="msvSDContainerResize" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDContainerLocked" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoHighlight" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoRibbon" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerStyle" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="msvSDContainerStyleCount" v:prompt="" v:val="VT0(14):26"/>
+				<v:ud v:nameU="msvSDContainerRequiredCategories" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="msvSDContainerExcludedCategories" v:prompt="" v:val="VT4(DoNotContain)"/>
+				<v:ud v:nameU="msvSDHeadingStyle" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDHeadingStyleCount" v:prompt="" v:val="VT0(4):26"/>
+				<v:ud v:nameU="HeadingSide" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingSpan" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingAlign" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="RTL" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="FnForceContrast" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="HColor1" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="HColor2" v:prompt="" v:val="VT5(#fefefe)"/>
+				<v:ud v:nameU="HColor3" v:prompt="" v:val="VT5(#e9e9e9)"/>
+				<v:ud v:nameU="HColor4" v:prompt="" v:val="VT5(#efefef)"/>
+				<v:ud v:nameU="BColor1" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="BColor2" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="LineColor" v:prompt="" v:val="VT5(#d5d5d5)"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="Embellishment" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="visMasterStencil" v:prompt="" v:val="VT4(SDCONT_M.vssx)"/>
+			</v:userDefs>
+			<title>Clásico.253</title>
+			<g id="group37-90" v:mID="37" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(2):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Corner6" v:prompt="" v:val="VT0(0.19685039370079):24"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="BackFillColor" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="BackLineColor" v:prompt="" v:val="VT5(#1f477d)"/>
+					<v:ud v:nameU="DarkerColor" v:prompt="" v:val="VT5(#1f477d)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT5(#ffffff)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+				</v:userDefs>
+				<title>Hoja.37</title>
+				<g id="shape38-91" v:mID="38" v:groupContext="shape" v:layerMember="0" transform="translate(2.83465,2.83465)">
+					<title>Hoja.38</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(2):26"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="OffsetX10" v:prompt="" v:val="VT0(0.039370078740157):24"/>
+						<v:ud v:nameU="OffsetY10" v:prompt="" v:val="VT0(-0.039370078740157):24"/>
+						<v:ud v:nameU="BackFillColor" v:prompt="" v:val="VT5(#96afcf)"/>
+						<v:ud v:nameU="BackLineColor" v:prompt="" v:val="VT5(#1f477d)"/>
+						<v:ud v:nameU="DarkerColor" v:prompt="" v:val="VT5(#1f477d)"/>
+					</v:userDefs>
+				</g>
+				<g id="shape37-93" v:mID="37" v:groupContext="groupContent" v:layerMember="0">
+					<path d="M0 833.02 L207.28 833.02 L414.56 833.02 L414.56 588.64 L207.28 588.64 L0 588.64 L0 833.02 Z"
+							class="st10"/>
+				</g>
+			</g>
+			<g id="group39-95" transform="translate(0,-218.873)" v:mID="39" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Heading)"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(2):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Inset" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsideRadius" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsetXInt" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="HTxtMargin" v:prompt="" v:val="VT0(0.059055118110236):24"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="SquareCorners7" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Offset" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Rounding8" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+					<v:ud v:nameU="InsetX9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="InsetY9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY11" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Width12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="msvSDContainerHeadingEdge" v:prompt="" v:val="VT4(Bottom)"/>
+					<v:ud v:nameU="HLineVisible" v:prompt="" v:val="VT0(1):5"/>
+					<v:ud v:nameU="HFillVisible" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT5(#ffffff)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#ffffff)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(5.7578045048306):1"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(5.7578045048306):1"/>
+				</v:userDefs>
+				<title>Hoja.39</title>
+				<desc>Solar monitoring system</desc>
+				<g id="shape40-96" v:mID="40" v:groupContext="shape" v:layerMember="0">
+					<title>Hoja.40</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(2):26"/>
+						<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+						<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+						<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+						<v:ud v:nameU="BowHeight7" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+						<v:ud v:nameU="Offset7" v:prompt="" v:val="VT0(0.0052083333333333):3"/>
+						<v:ud v:nameU="AnchorPt7" v:prompt="" v:val="VT0(0.64439796587927):24"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(5.7578045048306):1"/>
+					</v:userDefs>
+				</g>
+				<g id="shape39-99" v:mID="39" v:groupContext="groupContent" v:layerMember="0">
+					<v:textBlock v:margins="rect(4,6,4,6)" v:tabSpace="42.5197"/>
+					<v:textRect cx="207.281" cy="820.268" width="414.57" height="25.5118"/>
+					<path d="M0 833.02 L414.56 833.02 L414.56 807.51 L207.28 807.51 L0 807.51 L0 833.02 Z" class="st11"/>
+					<text x="138.35" y="823.87" class="st3" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Solar monitoring system</text>				</g>
+			</g>
+		</g>
+		<g id="group41-102" transform="translate(130.719,-40.012)" v:mID="41" v:groupContext="group" v:layerMember="0">
+			<v:userDefs>
+				<v:ud v:nameU="msvShapeCategories" v:prompt="" v:val="VT4(ContainerStyleDefaults)"/>
+				<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Container)"/>
+				<v:ud v:nameU="msvSDContainerMargin" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+				<v:ud v:nameU="msvSDContainerResize" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDContainerLocked" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoHighlight" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoRibbon" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerStyle" v:prompt="" v:val="VT0(7):26"/>
+				<v:ud v:nameU="msvSDContainerStyleCount" v:prompt="" v:val="VT0(14):26"/>
+				<v:ud v:nameU="msvSDContainerRequiredCategories" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="msvSDContainerExcludedCategories" v:prompt="" v:val="VT4(DoNotContain)"/>
+				<v:ud v:nameU="msvSDHeadingStyle" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDHeadingStyleCount" v:prompt="" v:val="VT0(4):26"/>
+				<v:ud v:nameU="HeadingSide" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingSpan" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingAlign" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="RTL" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="FnForceContrast" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#96afcf)"/>
+				<v:ud v:nameU="HColor1" v:prompt="" v:val="VT5(#e0e8f1)"/>
+				<v:ud v:nameU="HColor2" v:prompt="" v:val="VT5(#b4c6dc)"/>
+				<v:ud v:nameU="HColor3" v:prompt="" v:val="VT5(#89a6c9)"/>
+				<v:ud v:nameU="HColor4" v:prompt="" v:val="VT5(#b7cde8)"/>
+				<v:ud v:nameU="BColor1" v:prompt="" v:val="VT5(#eff3f8)"/>
+				<v:ud v:nameU="BColor2" v:prompt="" v:val="VT5(#e0e8f1)"/>
+				<v:ud v:nameU="LineColor" v:prompt="" v:val="VT5(#5b84b5)"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="Embellishment" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="visMasterStencil" v:prompt="" v:val="VT4(SDCONT_M.vssx)"/>
+			</v:userDefs>
+			<title>Pancarta.273</title>
+			<g id="group42-103" v:mID="42" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Corner6" v:prompt="" v:val="VT0(0.19685039370079):24"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT5(#e0e8f1)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT5(#eff3f8)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#e0e8f1)"/>
+				</v:userDefs>
+				<title>Hoja.42</title>
+				<g id="shape43-104" v:mID="43" v:groupContext="shape" v:layerMember="0" transform="translate(2.83465,2.83465)">
+					<title>Hoja.43</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="OffsetX10" v:prompt="" v:val="VT0(0.039370078740157):24"/>
+						<v:ud v:nameU="OffsetY10" v:prompt="" v:val="VT0(-0.039370078740157):24"/>
+					</v:userDefs>
+				</g>
+				<g id="shape42-106" v:mID="42" v:groupContext="groupContent" v:layerMember="0">
+					<path d="M0 833.02 L197.68 833.02 L395.37 833.02 L395.37 734.71 L197.68 734.71 L0 734.71 L0 833.02 Z"
+							class="st6"/>
+				</g>
+			</g>
+			<g id="group44-108" transform="translate(0,-72.8023)" v:mID="44" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Heading)"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Inset" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsideRadius" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsetXInt" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="HTxtMargin" v:prompt="" v:val="VT0(0.059055118110236):24"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="SquareCorners7" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Offset" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Rounding8" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+					<v:ud v:nameU="InsetX9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="InsetY9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY11" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Width12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="msvSDContainerHeadingEdge" v:prompt="" v:val="VT4(Bottom)"/>
+					<v:ud v:nameU="HLineVisible" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="HFillVisible" v:prompt="" v:val="VT0(1):5"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(5.4912326264232):1"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(5.4912326264232):1"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(0):26"/>
+				</v:userDefs>
+				<title>Hoja.44</title>
+				<desc>Processing Module</desc>
+				<g id="shape45-109" v:mID="45" v:groupContext="shape" v:layerMember="0" transform="translate(0,12.3809)">
+					<title>Hoja.45</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+						<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+						<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+						<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+						<v:ud v:nameU="BowHeight7" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+						<v:ud v:nameU="Offset7" v:prompt="" v:val="VT0(0.0052083333333333):3"/>
+						<v:ud v:nameU="AnchorPt7" v:prompt="" v:val="VT0(0.49676017060367):24"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(5.4912326264232):1"/>
+					</v:userDefs>
+					<path d="M0.38 833.02 A2293.25 2293.25 0 0 1 394.99 833.02 L394.99 828.77 A2293.25 2293.25 -180 0 0 0.38 828.77
+								 L0.37 833.02 Z" class="st9"/>
+				</g>
+				<g id="shape44-112" v:mID="44" v:groupContext="groupContent" v:layerMember="0">
+					<v:textBlock v:margins="rect(4,6,4,6)" v:tabSpace="42.5197"/>
+					<v:textRect cx="197.684" cy="820.268" width="395.37" height="25.5118"/>
+					<path d="M-0 841.53 A2301.96 2301.96 0 0 1 395.37 841.53 L395.37 807.51 L0 807.51 L0 841.53 Z" class="st7"/>
+					<text x="144.34" y="823.87" class="st3" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Processing Module</text>				</g>
+			</g>
+		</g>
+		<g id="group46-116" transform="translate(137.998,-286.099)" v:mID="46" v:groupContext="group" v:layerMember="0">
+			<v:userDefs>
+				<v:ud v:nameU="msvShapeCategories" v:prompt="" v:val="VT4(ContainerStyleDefaults)"/>
+				<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Container)"/>
+				<v:ud v:nameU="msvSDContainerMargin" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+				<v:ud v:nameU="msvSDContainerResize" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDContainerLocked" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoHighlight" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoRibbon" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerStyle" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="msvSDContainerStyleCount" v:prompt="" v:val="VT0(14):26"/>
+				<v:ud v:nameU="msvSDContainerRequiredCategories" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="msvSDContainerExcludedCategories" v:prompt="" v:val="VT4(DoNotContain)"/>
+				<v:ud v:nameU="msvSDHeadingStyle" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDHeadingStyleCount" v:prompt="" v:val="VT0(4):26"/>
+				<v:ud v:nameU="HeadingSide" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingSpan" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingAlign" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="RTL" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="FnForceContrast" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="HColor1" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="HColor2" v:prompt="" v:val="VT5(#fefefe)"/>
+				<v:ud v:nameU="HColor3" v:prompt="" v:val="VT5(#e9e9e9)"/>
+				<v:ud v:nameU="HColor4" v:prompt="" v:val="VT5(#efefef)"/>
+				<v:ud v:nameU="BColor1" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="BColor2" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="LineColor" v:prompt="" v:val="VT5(#d5d5d5)"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="Embellishment" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="visMasterStencil" v:prompt="" v:val="VT4(SDCONT_M.vssx)"/>
+			</v:userDefs>
+			<title>Clásico.321</title>
+			<g id="group47-117" v:mID="47" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(2):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Corner6" v:prompt="" v:val="VT0(0.19685039370079):24"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="BackFillColor" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="BackLineColor" v:prompt="" v:val="VT5(#1f477d)"/>
+					<v:ud v:nameU="DarkerColor" v:prompt="" v:val="VT5(#1f477d)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT5(#ffffff)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+				</v:userDefs>
+				<title>Hoja.47</title>
+				<g id="shape48-118" v:mID="48" v:groupContext="shape" v:layerMember="0" transform="translate(2.83465,2.83465)">
+					<title>Hoja.48</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(2):26"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="OffsetX10" v:prompt="" v:val="VT0(0.039370078740157):24"/>
+						<v:ud v:nameU="OffsetY10" v:prompt="" v:val="VT0(-0.039370078740157):24"/>
+						<v:ud v:nameU="BackFillColor" v:prompt="" v:val="VT5(#96afcf)"/>
+						<v:ud v:nameU="BackLineColor" v:prompt="" v:val="VT5(#1f477d)"/>
+						<v:ud v:nameU="DarkerColor" v:prompt="" v:val="VT5(#1f477d)"/>
+					</v:userDefs>
+				</g>
+				<g id="shape47-120" v:mID="47" v:groupContext="groupContent" v:layerMember="0">
+					<path d="M0 833.02 L110.27 833.02 L220.54 833.02 L220.54 570.82 L110.27 570.82 L0 570.82 L0 833.02 Z"
+							class="st12"/>
+				</g>
+			</g>
+			<g id="group49-122" transform="translate(0,-236.693)" v:mID="49" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Heading)"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(2):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Inset" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsideRadius" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsetXInt" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="HTxtMargin" v:prompt="" v:val="VT0(0.059055118110236):24"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="SquareCorners7" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Offset" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Rounding8" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+					<v:ud v:nameU="InsetX9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="InsetY9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY11" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Width12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="msvSDContainerHeadingEdge" v:prompt="" v:val="VT4(Bottom)"/>
+					<v:ud v:nameU="HLineVisible" v:prompt="" v:val="VT0(1):5"/>
+					<v:ud v:nameU="HFillVisible" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT5(#ffffff)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#ffffff)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(3.0629921036687):1"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(3.0629921036687):1"/>
+				</v:userDefs>
+				<title>Hoja.49</title>
+				<desc>Data Processing System</desc>
+				<g id="shape50-123" v:mID="50" v:groupContext="shape" v:layerMember="0">
+					<title>Hoja.50</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(2):26"/>
+						<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+						<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+						<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+						<v:ud v:nameU="BowHeight7" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+						<v:ud v:nameU="Offset7" v:prompt="" v:val="VT0(0.0052083333333333):3"/>
+						<v:ud v:nameU="AnchorPt7" v:prompt="" v:val="VT0(0.64439796587927):24"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(3.0629921036687):1"/>
+					</v:userDefs>
+				</g>
+				<g id="shape49-126" v:mID="49" v:groupContext="groupContent" v:layerMember="0">
+					<v:textBlock v:margins="rect(4,6,4,6)" v:tabSpace="42.5197"/>
+					<v:textRect cx="110.268" cy="820.268" width="220.54" height="25.5118"/>
+					<path d="M0 833.02 L220.54 833.02 L220.54 807.51 L110.27 807.51 L0 807.51 L0 833.02 Z" class="st13"/>
+					<text x="43.18" y="823.87" class="st3" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Data Processing System</text>				</g>
+			</g>
+		</g>
+		<g id="group51-129" transform="translate(151.019,-369.403)" v:mID="51" v:groupContext="group" v:layerMember="0">
+			<v:userDefs>
+				<v:ud v:nameU="msvShapeCategories" v:prompt="" v:val="VT4(ContainerStyleDefaults)"/>
+				<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Container)"/>
+				<v:ud v:nameU="msvSDContainerMargin" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+				<v:ud v:nameU="msvSDContainerResize" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDContainerLocked" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoHighlight" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoRibbon" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerStyle" v:prompt="" v:val="VT0(7):26"/>
+				<v:ud v:nameU="msvSDContainerStyleCount" v:prompt="" v:val="VT0(14):26"/>
+				<v:ud v:nameU="msvSDContainerRequiredCategories" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="msvSDContainerExcludedCategories" v:prompt="" v:val="VT4(DoNotContain)"/>
+				<v:ud v:nameU="msvSDHeadingStyle" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDHeadingStyleCount" v:prompt="" v:val="VT0(4):26"/>
+				<v:ud v:nameU="HeadingSide" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingSpan" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingAlign" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="RTL" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="FnForceContrast" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#96afcf)"/>
+				<v:ud v:nameU="HColor1" v:prompt="" v:val="VT5(#e0e8f1)"/>
+				<v:ud v:nameU="HColor2" v:prompt="" v:val="VT5(#b4c6dc)"/>
+				<v:ud v:nameU="HColor3" v:prompt="" v:val="VT5(#89a6c9)"/>
+				<v:ud v:nameU="HColor4" v:prompt="" v:val="VT5(#b7cde8)"/>
+				<v:ud v:nameU="BColor1" v:prompt="" v:val="VT5(#eff3f8)"/>
+				<v:ud v:nameU="BColor2" v:prompt="" v:val="VT5(#e0e8f1)"/>
+				<v:ud v:nameU="LineColor" v:prompt="" v:val="VT5(#5b84b5)"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="Embellishment" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="visMasterStencil" v:prompt="" v:val="VT4(SDCONT_M.vssx)"/>
+			</v:userDefs>
+			<title>Pancarta.326</title>
+			<g id="group52-130" v:mID="52" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Corner6" v:prompt="" v:val="VT0(0.19685039370079):24"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT5(#e0e8f1)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT5(#eff3f8)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#e0e8f1)"/>
+				</v:userDefs>
+				<title>Hoja.52</title>
+				<g id="shape53-131" v:mID="53" v:groupContext="shape" v:layerMember="0" transform="translate(2.83465,2.83465)">
+					<title>Hoja.53</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="OffsetX10" v:prompt="" v:val="VT0(0.039370078740157):24"/>
+						<v:ud v:nameU="OffsetY10" v:prompt="" v:val="VT0(-0.039370078740157):24"/>
+					</v:userDefs>
+				</g>
+				<g id="shape52-133" v:mID="52" v:groupContext="groupContent" v:layerMember="0">
+					<path d="M0 833.02 L97.43 833.02 L194.85 833.02 L194.85 773.53 L97.43 773.53 L0 773.53 L0 833.02 Z" class="st6"/>
+				</g>
+			</g>
+			<g id="group54-135" transform="translate(0,-33.9798)" v:mID="54" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Heading)"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Inset" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsideRadius" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsetXInt" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="HTxtMargin" v:prompt="" v:val="VT0(0.059055118110236):24"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="SquareCorners7" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Offset" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Rounding8" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+					<v:ud v:nameU="InsetX9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="InsetY9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY11" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Width12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="msvSDContainerHeadingEdge" v:prompt="" v:val="VT4(Bottom)"/>
+					<v:ud v:nameU="HLineVisible" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="HFillVisible" v:prompt="" v:val="VT0(1):5"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(2.7062817289886):1"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.7062817289886):1"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(0):26"/>
+				</v:userDefs>
+				<title>Hoja.54</title>
+				<desc>Communication Module</desc>
+				<g id="shape55-136" v:mID="55" v:groupContext="shape" v:layerMember="0" transform="translate(0,12.3809)">
+					<title>Hoja.55</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+						<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+						<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+						<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+						<v:ud v:nameU="BowHeight7" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+						<v:ud v:nameU="Offset7" v:prompt="" v:val="VT0(0.0052083333333333):3"/>
+						<v:ud v:nameU="AnchorPt7" v:prompt="" v:val="VT0(0.49676017060367):24"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.7062817289886):1"/>
+					</v:userDefs>
+					<path d="M0.37 833.02 A558.05 558.05 0 0 1 194.48 833.02 L194.48 828.77 A558.05 558.05 -180 0 0 0.37 828.77 L0.37
+								 833.02 Z" class="st9"/>
+				</g>
+				<g id="shape54-139" v:mID="54" v:groupContext="groupContent" v:layerMember="0">
+					<v:textBlock v:margins="rect(4,6,4,6)" v:tabSpace="42.5197"/>
+					<v:textRect cx="97.4261" cy="820.268" width="194.86" height="25.5118"/>
+					<path d="M0 841.53 A562.338 562.338 0 0 1 194.85 841.53 L194.85 807.51 L0 807.51 L0 841.53 Z" class="st7"/>
+					<text x="28.67" y="823.87" class="st3" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Communication Module</text>				</g>
+			</g>
+		</g>
+		<g id="group56-143" transform="translate(151.019,-445.85)" v:mID="56" v:groupContext="group" v:layerMember="0">
+			<v:userDefs>
+				<v:ud v:nameU="msvShapeCategories" v:prompt="" v:val="VT4(ContainerStyleDefaults)"/>
+				<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Container)"/>
+				<v:ud v:nameU="msvSDContainerMargin" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+				<v:ud v:nameU="msvSDContainerResize" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDContainerLocked" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoHighlight" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoRibbon" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerStyle" v:prompt="" v:val="VT0(7):26"/>
+				<v:ud v:nameU="msvSDContainerStyleCount" v:prompt="" v:val="VT0(14):26"/>
+				<v:ud v:nameU="msvSDContainerRequiredCategories" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="msvSDContainerExcludedCategories" v:prompt="" v:val="VT4(DoNotContain)"/>
+				<v:ud v:nameU="msvSDHeadingStyle" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDHeadingStyleCount" v:prompt="" v:val="VT0(4):26"/>
+				<v:ud v:nameU="HeadingSide" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingSpan" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingAlign" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="RTL" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="FnForceContrast" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#96afcf)"/>
+				<v:ud v:nameU="HColor1" v:prompt="" v:val="VT5(#e0e8f1)"/>
+				<v:ud v:nameU="HColor2" v:prompt="" v:val="VT5(#b4c6dc)"/>
+				<v:ud v:nameU="HColor3" v:prompt="" v:val="VT5(#89a6c9)"/>
+				<v:ud v:nameU="HColor4" v:prompt="" v:val="VT5(#b7cde8)"/>
+				<v:ud v:nameU="BColor1" v:prompt="" v:val="VT5(#eff3f8)"/>
+				<v:ud v:nameU="BColor2" v:prompt="" v:val="VT5(#e0e8f1)"/>
+				<v:ud v:nameU="LineColor" v:prompt="" v:val="VT5(#5b84b5)"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="Embellishment" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="visMasterStencil" v:prompt="" v:val="VT4(SDCONT_M.vssx)"/>
+			</v:userDefs>
+			<title>Pancarta.341</title>
+			<g id="group57-144" v:mID="57" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Corner6" v:prompt="" v:val="VT0(0.19685039370079):24"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT5(#e0e8f1)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT5(#eff3f8)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#e0e8f1)"/>
+				</v:userDefs>
+				<title>Hoja.57</title>
+				<g id="shape58-145" v:mID="58" v:groupContext="shape" v:layerMember="0" transform="translate(2.83465,2.83465)">
+					<title>Hoja.58</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="OffsetX10" v:prompt="" v:val="VT0(0.039370078740157):24"/>
+						<v:ud v:nameU="OffsetY10" v:prompt="" v:val="VT0(-0.039370078740157):24"/>
+					</v:userDefs>
+				</g>
+				<g id="shape57-147" v:mID="57" v:groupContext="groupContent" v:layerMember="0">
+					<path d="M0 833.02 L97.43 833.02 L194.85 833.02 L194.85 773.53 L97.43 773.53 L0 773.53 L0 833.02 Z" class="st6"/>
+				</g>
+			</g>
+			<g id="group59-149" transform="translate(0,-33.9798)" v:mID="59" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Heading)"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Inset" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsideRadius" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsetXInt" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="HTxtMargin" v:prompt="" v:val="VT0(0.059055118110236):24"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="SquareCorners7" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Offset" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Rounding8" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+					<v:ud v:nameU="InsetX9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="InsetY9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY11" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Width12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="msvSDContainerHeadingEdge" v:prompt="" v:val="VT4(Bottom)"/>
+					<v:ud v:nameU="HLineVisible" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="HFillVisible" v:prompt="" v:val="VT0(1):5"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(2.7062817289886):1"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.7062817289886):1"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(0):26"/>
+				</v:userDefs>
+				<title>Hoja.59</title>
+				<desc>Processing Module</desc>
+				<g id="shape60-150" v:mID="60" v:groupContext="shape" v:layerMember="0" transform="translate(0,12.3809)">
+					<title>Hoja.60</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+						<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+						<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+						<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+						<v:ud v:nameU="BowHeight7" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+						<v:ud v:nameU="Offset7" v:prompt="" v:val="VT0(0.0052083333333333):3"/>
+						<v:ud v:nameU="AnchorPt7" v:prompt="" v:val="VT0(0.49676017060367):24"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.7062817289886):1"/>
+					</v:userDefs>
+					<path d="M0.37 833.02 A558.05 558.05 0 0 1 194.48 833.02 L194.48 828.77 A558.05 558.05 -180 0 0 0.37 828.77 L0.37
+								 833.02 Z" class="st9"/>
+				</g>
+				<g id="shape59-153" v:mID="59" v:groupContext="groupContent" v:layerMember="0">
+					<v:textBlock v:margins="rect(4,6,4,6)" v:tabSpace="42.5197"/>
+					<v:textRect cx="97.4261" cy="820.268" width="194.86" height="25.5118"/>
+					<path d="M0 841.53 A562.338 562.338 0 0 1 194.85 841.53 L194.85 807.51 L0 807.51 L0 841.53 Z" class="st7"/>
+					<text x="44.08" y="823.87" class="st3" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Processing Module</text>				</g>
+			</g>
+		</g>
+		<g id="group61-157" transform="translate(151.019,-295.897)" v:mID="61" v:groupContext="group" v:layerMember="0">
+			<v:userDefs>
+				<v:ud v:nameU="msvShapeCategories" v:prompt="" v:val="VT4(ContainerStyleDefaults)"/>
+				<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Container)"/>
+				<v:ud v:nameU="msvSDContainerMargin" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+				<v:ud v:nameU="msvSDContainerResize" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDContainerLocked" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoHighlight" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoRibbon" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerStyle" v:prompt="" v:val="VT0(7):26"/>
+				<v:ud v:nameU="msvSDContainerStyleCount" v:prompt="" v:val="VT0(14):26"/>
+				<v:ud v:nameU="msvSDContainerRequiredCategories" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="msvSDContainerExcludedCategories" v:prompt="" v:val="VT4(DoNotContain)"/>
+				<v:ud v:nameU="msvSDHeadingStyle" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDHeadingStyleCount" v:prompt="" v:val="VT0(4):26"/>
+				<v:ud v:nameU="HeadingSide" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingSpan" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingAlign" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="RTL" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="FnForceContrast" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#96afcf)"/>
+				<v:ud v:nameU="HColor1" v:prompt="" v:val="VT5(#e0e8f1)"/>
+				<v:ud v:nameU="HColor2" v:prompt="" v:val="VT5(#b4c6dc)"/>
+				<v:ud v:nameU="HColor3" v:prompt="" v:val="VT5(#89a6c9)"/>
+				<v:ud v:nameU="HColor4" v:prompt="" v:val="VT5(#b7cde8)"/>
+				<v:ud v:nameU="BColor1" v:prompt="" v:val="VT5(#eff3f8)"/>
+				<v:ud v:nameU="BColor2" v:prompt="" v:val="VT5(#e0e8f1)"/>
+				<v:ud v:nameU="LineColor" v:prompt="" v:val="VT5(#5b84b5)"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="Embellishment" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="visMasterStencil" v:prompt="" v:val="VT4(SDCONT_M.vssx)"/>
+			</v:userDefs>
+			<title>Pancarta.359</title>
+			<g id="group62-158" v:mID="62" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Corner6" v:prompt="" v:val="VT0(0.19685039370079):24"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT5(#e0e8f1)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT5(#eff3f8)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#e0e8f1)"/>
+				</v:userDefs>
+				<title>Hoja.62</title>
+				<g id="shape63-159" v:mID="63" v:groupContext="shape" v:layerMember="0" transform="translate(2.83465,2.83465)">
+					<title>Hoja.63</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="OffsetX10" v:prompt="" v:val="VT0(0.039370078740157):24"/>
+						<v:ud v:nameU="OffsetY10" v:prompt="" v:val="VT0(-0.039370078740157):24"/>
+					</v:userDefs>
+				</g>
+				<g id="shape62-161" v:mID="62" v:groupContext="groupContent" v:layerMember="0">
+					<path d="M0 833.02 L95.25 833.02 L190.51 833.02 L190.51 773.53 L95.25 773.53 L0 773.53 L0 833.02 Z" class="st6"/>
+				</g>
+			</g>
+			<g id="group64-163" transform="translate(0,-33.9798)" v:mID="64" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Heading)"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Inset" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsideRadius" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsetXInt" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="HTxtMargin" v:prompt="" v:val="VT0(0.059055118110236):24"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="SquareCorners7" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Offset" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Rounding8" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+					<v:ud v:nameU="InsetX9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="InsetY9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY11" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Width12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="msvSDContainerHeadingEdge" v:prompt="" v:val="VT4(Bottom)"/>
+					<v:ud v:nameU="HLineVisible" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="HFillVisible" v:prompt="" v:val="VT0(1):5"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(2.6459215948996):1"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.6459215948996):1"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(0):26"/>
+				</v:userDefs>
+				<title>Hoja.64</title>
+				<desc>Memory Storage Module</desc>
+				<g id="shape65-164" v:mID="65" v:groupContext="shape" v:layerMember="0" transform="translate(0,12.3809)">
+					<title>Hoja.65</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+						<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+						<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+						<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+						<v:ud v:nameU="BowHeight7" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+						<v:ud v:nameU="Offset7" v:prompt="" v:val="VT0(0.0052083333333333):3"/>
+						<v:ud v:nameU="AnchorPt7" v:prompt="" v:val="VT0(0.49676017060367):24"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.6459215948996):1"/>
+					</v:userDefs>
+					<path d="M0.38 833.02 A533.528 533.528 0 0 1 190.13 833.02 L190.13 828.77 A533.528 533.528 -180 0 0 0.38 828.77
+								 L0.37 833.02 Z" class="st9"/>
+				</g>
+				<g id="shape64-167" v:mID="64" v:groupContext="groupContent" v:layerMember="0">
+					<v:textBlock v:margins="rect(4,6,4,6)" v:tabSpace="42.5197"/>
+					<v:textRect cx="95.2532" cy="820.268" width="190.51" height="25.5118"/>
+					<path d="M-0 841.53 A537.721 537.721 0 0 1 190.51 841.53 L190.51 807.51 L0 807.51 L0 841.53 Z" class="st7"/>
+					<text x="24.51" y="823.87" class="st3" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Memory Storage Module</text>				</g>
+			</g>
+		</g>
+		<g id="group66-171" transform="translate(129.599,-145.681)" v:mID="66" v:groupContext="group" v:layerMember="0">
+			<v:userDefs>
+				<v:ud v:nameU="msvShapeCategories" v:prompt="" v:val="VT4(ContainerStyleDefaults)"/>
+				<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Container)"/>
+				<v:ud v:nameU="msvSDContainerMargin" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+				<v:ud v:nameU="msvSDContainerResize" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDContainerLocked" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoHighlight" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoRibbon" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerStyle" v:prompt="" v:val="VT0(7):26"/>
+				<v:ud v:nameU="msvSDContainerStyleCount" v:prompt="" v:val="VT0(14):26"/>
+				<v:ud v:nameU="msvSDContainerRequiredCategories" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="msvSDContainerExcludedCategories" v:prompt="" v:val="VT4(DoNotContain)"/>
+				<v:ud v:nameU="msvSDHeadingStyle" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDHeadingStyleCount" v:prompt="" v:val="VT0(4):26"/>
+				<v:ud v:nameU="HeadingSide" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingSpan" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingAlign" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="RTL" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="FnForceContrast" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#96afcf)"/>
+				<v:ud v:nameU="HColor1" v:prompt="" v:val="VT5(#e0e8f1)"/>
+				<v:ud v:nameU="HColor2" v:prompt="" v:val="VT5(#b4c6dc)"/>
+				<v:ud v:nameU="HColor3" v:prompt="" v:val="VT5(#89a6c9)"/>
+				<v:ud v:nameU="HColor4" v:prompt="" v:val="VT5(#b7cde8)"/>
+				<v:ud v:nameU="BColor1" v:prompt="" v:val="VT5(#eff3f8)"/>
+				<v:ud v:nameU="BColor2" v:prompt="" v:val="VT5(#e0e8f1)"/>
+				<v:ud v:nameU="LineColor" v:prompt="" v:val="VT5(#5b84b5)"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="Embellishment" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="visMasterStencil" v:prompt="" v:val="VT4(SDCONT_M.vssx)"/>
+			</v:userDefs>
+			<title>Pancarta.405</title>
+			<g id="group67-172" v:mID="67" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Corner6" v:prompt="" v:val="VT0(0.19685039370079):24"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT5(#e0e8f1)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT5(#eff3f8)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#e0e8f1)"/>
+				</v:userDefs>
+				<title>Hoja.67</title>
+				<g id="shape68-173" v:mID="68" v:groupContext="shape" v:layerMember="0" transform="translate(2.83465,2.83465)">
+					<title>Hoja.68</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="OffsetX10" v:prompt="" v:val="VT0(0.039370078740157):24"/>
+						<v:ud v:nameU="OffsetY10" v:prompt="" v:val="VT0(-0.039370078740157):24"/>
+					</v:userDefs>
+				</g>
+				<g id="shape67-175" v:mID="67" v:groupContext="groupContent" v:layerMember="0">
+					<path d="M0 833.02 L198.24 833.02 L396.49 833.02 L396.49 737.35 L198.24 737.35 L0 737.35 L0 833.02 Z"
+							class="st6"/>
+				</g>
+			</g>
+			<g id="group69-177" transform="translate(0,-70.1575)" v:mID="69" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Heading)"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Inset" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsideRadius" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsetXInt" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="HTxtMargin" v:prompt="" v:val="VT0(0.059055118110236):24"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="SquareCorners7" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Offset" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Rounding8" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+					<v:ud v:nameU="InsetX9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="InsetY9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY11" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Width12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="msvSDContainerHeadingEdge" v:prompt="" v:val="VT4(Bottom)"/>
+					<v:ud v:nameU="HLineVisible" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="HFillVisible" v:prompt="" v:val="VT0(1):5"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(5.5067854158068):1"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(5.5067854158068):1"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(0):26"/>
+				</v:userDefs>
+				<title>Hoja.69</title>
+				<desc>Sensor Module</desc>
+				<g id="shape70-178" v:mID="70" v:groupContext="shape" v:layerMember="0" transform="translate(0,12.3809)">
+					<title>Hoja.70</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(7):26"/>
+						<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+						<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+						<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+						<v:ud v:nameU="BowHeight7" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+						<v:ud v:nameU="Offset7" v:prompt="" v:val="VT0(0.0052083333333333):3"/>
+						<v:ud v:nameU="AnchorPt7" v:prompt="" v:val="VT0(0.49676017060367):24"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(5.5067854158068):1"/>
+					</v:userDefs>
+					<path d="M0.37 833.02 A2306.26 2306.26 0 0 1 396.11 833.02 L396.11 828.77 A2306.26 2306.26 -180 0 0 0.37 828.77
+								 L0.37 833.02 Z" class="st9"/>
+				</g>
+				<g id="shape69-181" v:mID="69" v:groupContext="groupContent" v:layerMember="0">
+					<v:textBlock v:margins="rect(4,6,4,6)" v:tabSpace="42.5197"/>
+					<v:textRect cx="198.244" cy="820.268" width="396.49" height="25.5118"/>
+					<path d="M-0 841.53 A2314.99 2314.99 0 0 1 396.49 841.53 L396.49 807.51 L0 807.51 L0 841.53 Z" class="st7"/>
+					<text x="155.89" y="823.87" class="st3" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Sensor Module</text>				</g>
+			</g>
+		</g>
+		<g id="group71-185" transform="translate(608.549,-30.9812)" v:mID="71" v:groupContext="group" v:layerMember="0">
+			<v:userDefs>
+				<v:ud v:nameU="msvShapeCategories" v:prompt="" v:val="VT4(ContainerStyleDefaults)"/>
+				<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Container)"/>
+				<v:ud v:nameU="msvSDContainerMargin" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+				<v:ud v:nameU="msvSDContainerResize" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDContainerLocked" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoHighlight" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerNoRibbon" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="msvSDContainerStyle" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="msvSDContainerStyleCount" v:prompt="" v:val="VT0(14):26"/>
+				<v:ud v:nameU="msvSDContainerRequiredCategories" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="msvSDContainerExcludedCategories" v:prompt="" v:val="VT4(DoNotContain)"/>
+				<v:ud v:nameU="msvSDHeadingStyle" v:prompt="" v:val="VT0(1):26"/>
+				<v:ud v:nameU="msvSDHeadingStyleCount" v:prompt="" v:val="VT0(4):26"/>
+				<v:ud v:nameU="HeadingSide" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingSpan" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="HeadingAlign" v:prompt="" v:val="VT0(0):26"/>
+				<v:ud v:nameU="RTL" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="FnForceContrast" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="HColor1" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="HColor2" v:prompt="" v:val="VT5(#fefefe)"/>
+				<v:ud v:nameU="HColor3" v:prompt="" v:val="VT5(#e9e9e9)"/>
+				<v:ud v:nameU="HColor4" v:prompt="" v:val="VT5(#efefef)"/>
+				<v:ud v:nameU="BColor1" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="BColor2" v:prompt="" v:val="VT5(#ffffff)"/>
+				<v:ud v:nameU="LineColor" v:prompt="" v:val="VT5(#d5d5d5)"/>
+				<v:ud v:nameU="visVersion" v:prompt="" v:val="VT0(15):26"/>
+				<v:ud v:nameU="Embellishment" v:prompt="" v:val="VT0(2):26"/>
+				<v:ud v:nameU="visMasterStencil" v:prompt="" v:val="VT4(SDCONT_M.vssx)"/>
+			</v:userDefs>
+			<title>Clásico.458</title>
+			<g id="group72-186" v:mID="72" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(2):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Corner6" v:prompt="" v:val="VT0(0.19685039370079):24"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="BackFillColor" v:prompt="" v:val="VT5(#96afcf)"/>
+					<v:ud v:nameU="BackLineColor" v:prompt="" v:val="VT5(#1f477d)"/>
+					<v:ud v:nameU="DarkerColor" v:prompt="" v:val="VT5(#1f477d)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT5(#ffffff)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+				</v:userDefs>
+				<title>Hoja.72</title>
+				<g id="shape73-187" v:mID="73" v:groupContext="shape" v:layerMember="0" transform="translate(2.83465,2.83465)">
+					<title>Hoja.73</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(2):26"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="OffsetX10" v:prompt="" v:val="VT0(0.039370078740157):24"/>
+						<v:ud v:nameU="OffsetY10" v:prompt="" v:val="VT0(-0.039370078740157):24"/>
+						<v:ud v:nameU="BackFillColor" v:prompt="" v:val="VT5(#96afcf)"/>
+						<v:ud v:nameU="BackLineColor" v:prompt="" v:val="VT5(#1f477d)"/>
+						<v:ud v:nameU="DarkerColor" v:prompt="" v:val="VT5(#1f477d)"/>
+					</v:userDefs>
+				</g>
+				<g id="shape72-189" v:mID="72" v:groupContext="groupContent" v:layerMember="0">
+					<path d="M0 833.02 L87.87 833.02 L175.75 833.02 L175.75 588.64 L87.87 588.64 L0 588.64 L0 833.02 Z"
+							class="st14"/>
+				</g>
+			</g>
+			<g id="group74-191" transform="translate(0,-176.354)" v:mID="74" v:groupContext="group" v:layerMember="0">
+				<v:userDefs>
+					<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT4(Heading)"/>
+					<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(2):26"/>
+					<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HSpan" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="HorzAlign" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+					<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Inset" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsideRadius" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="InsetXInt" v:prompt="" v:val="VT0(0):24"/>
+					<v:ud v:nameU="HTxtMargin" v:prompt="" v:val="VT0(0.059055118110236):24"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+					<v:ud v:nameU="SquareCorners7" v:prompt="" v:val="VT0(3):26"/>
+					<v:ud v:nameU="Offset" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Rounding8" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+					<v:ud v:nameU="InsetX9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="InsetY9" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY11" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="OffsetY12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="Width12" v:prompt="" v:val="VT0(0):26"/>
+					<v:ud v:nameU="msvSDContainerHeadingEdge" v:prompt="" v:val="VT4(Bottom)"/>
+					<v:ud v:nameU="HLineVisible" v:prompt="" v:val="VT0(1):5"/>
+					<v:ud v:nameU="HFillVisible" v:prompt="" v:val="VT0(0):5"/>
+					<v:ud v:nameU="FillForegndIn" v:prompt="" v:val="VT5(#ffffff)"/>
+					<v:ud v:nameU="FillBkgndIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="BaseColor" v:prompt="" v:val="VT5(#ffffff)"/>
+					<v:ud v:nameU="FillPatternIn" v:prompt="" v:val="VT0(1):26"/>
+					<v:ud v:nameU="HTxtWidth" v:prompt="" v:val="VT0(2.4409449027943):1"/>
+					<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.4409449027943):1"/>
+				</v:userDefs>
+				<title>Hoja.74</title>
+				<desc>Other systems for monitoring, parameterization, characterizat...</desc>
+				<g id="shape75-192" v:mID="75" v:groupContext="shape" v:layerMember="0">
+					<title>Hoja.75</title>
+					<v:userDefs>
+						<v:ud v:nameU="msvStructureType" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeColors" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="msvThemeEffects" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="CStyle" v:prompt="" v:val="VT0(2):26"/>
+						<v:ud v:nameU="Rounding" v:prompt="" v:val="VT0(0):1"/>
+						<v:ud v:nameU="SquareCorners" v:prompt="" v:val="VT0(3):26"/>
+						<v:ud v:nameU="HLeft" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.9527559055118):24"/>
+						<v:ud v:nameU="Hidden" v:prompt="" v:val="VT0(0):5"/>
+						<v:ud v:nameU="BowHeight7" v:prompt="" v:val="VT0(0.11811023622047):24"/>
+						<v:ud v:nameU="Offset7" v:prompt="" v:val="VT0(0.0052083333333333):3"/>
+						<v:ud v:nameU="AnchorPt7" v:prompt="" v:val="VT0(0.64439796587927):24"/>
+						<v:ud v:nameU="HSide" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HAlign" v:prompt="" v:val="VT0(0):26"/>
+						<v:ud v:nameU="HRight" v:prompt="" v:val="VT0(2.4409449027943):1"/>
+						<v:ud v:nameU="AnchorPt7" v:prompt="" v:val="VT0(1.5302247375328):24"/>
+					</v:userDefs>
+				</g>
+				<g id="shape74-195" v:mID="74" v:groupContext="groupContent" v:layerMember="0">
+					<v:textBlock v:margins="rect(4,6,4,6)" v:tabSpace="42.5197"/>
+					<v:textRect cx="87.874" cy="799.008" width="175.75" height="68.0315"/>
+					<path d="M0 833.02 L175.75 833.02 L175.75 764.99 L87.87 764.99 L0 764.99 L0 833.02 Z" class="st15"/>
+					<text x="37.66" y="781.01" class="st3" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Other systems for <tspan
+								x="54.69" dy="1.2em" class="st8">monitoring, </tspan><tspan x="37.47" dy="1.2em" class="st8">parameterization, </tspan><tspan
+								x="25.39" dy="1.2em" class="st8">characterization, etc...</tspan></text>				</g>
+			</g>
+		</g>
+		<g id="shape76-201" v:mID="76" v:groupContext="shape" transform="translate(251.983,-655.122)">
+			<title>Cuadro.21</title>
+			<desc>Azimuthal axis + Encoder</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="45.3543" cy="819.737" width="90.71" height="26.5748"/>
+			<rect x="0" y="806.449" width="90.7087" height="26.5748" class="st16"/>
+			<text x="8.86" y="816.14" class="st17" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Azimuthal axis <tspan
+						x="20.48" dy="1.2em" class="st8">+ Encoder</tspan></text>		</g>
+		<g id="shape77-205" v:mID="77" v:groupContext="shape" transform="translate(152.891,-655.122)">
+			<title>Cuadro.24</title>
+			<desc>Elevation axis + Encoder</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="42.5197" cy="819.737" width="85.04" height="26.5748"/>
+			<rect x="0" y="806.449" width="85.0394" height="26.5748" class="st16"/>
+			<text x="8.36" y="816.14" class="st17" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Elevation axis <tspan
+						x="17.65" dy="1.2em" class="st8">+ Encoder</tspan></text>		</g>
+		<g id="shape78-209" v:mID="78" v:groupContext="shape" transform="translate(184.676,-568.701)">
+			<title>Cuadro.78</title>
+			<desc>Energetic Module</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="63.59" cy="819.737" width="127.19" height="26.5748"/>
+			<rect x="0" y="806.449" width="127.18" height="26.5748" class="st18"/>
+			<text x="13.18" y="823.34" class="st3" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Energetic Module</text>		</g>
+		<g id="shape79-212" v:mID="79" v:groupContext="shape" transform="translate(190.988,-737.96)">
+			<title>Cuadro.123</title>
+			<desc>PV System</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="57.278" cy="818.283" width="114.56" height="29.4831"/>
+			<rect x="0" y="803.541" width="114.556" height="29.4831" class="st19"/>
+			<text x="29.45" y="821.88" class="st20" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>PV System</text>		</g>
+		<g id="shape80-215" v:mID="80" v:groupContext="shape" transform="translate(545.457,-456.856)">
+			<title>Cuadro.194</title>
+			<desc>DHT22 Temperature and Humidity Sensor</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="38.9163" cy="803.002" width="77.84" height="60.0451"/>
+			<rect x="0" y="772.979" width="77.8325" height="60.0451" class="st21"/>
+			<text x="20.59" y="785" class="st17" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>DHT22 <tspan x="8.27"
+						dy="1.2em" class="st8">Temperature </tspan><tspan x="5.75" dy="1.2em" class="st8">and Humidity </tspan><tspan
+						x="22.58" dy="1.2em" class="st8">Sensor</tspan></text>		</g>
+		<g id="shape81-221" v:mID="81" v:groupContext="shape" transform="translate(434.868,-456.856)">
+			<title>Cuadro.215</title>
+			<desc>ENS160 + AHT21 Air Quality Sensor</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="35.4331" cy="803.002" width="70.87" height="60.0451"/>
+			<rect x="0" y="772.979" width="70.8661" height="60.0451" class="st21"/>
+			<text x="10.21" y="785" class="st17" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>ENS160 + <tspan x="7.6"
+						dy="1.2em" class="st8">AHT21 Air </tspan><tspan x="17.44" dy="1.2em" class="st8">Quality </tspan><tspan
+						x="19.1" dy="1.2em" class="st8">Sensor</tspan></text>		</g>
+		<g id="shape82-227" v:mID="82" v:groupContext="shape" transform="translate(434.868,-384.005)">
+			<title>Cuadro.216</title>
+			<desc>LM75B Temperature Sensor Module</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="35.4331" cy="802.681" width="70.87" height="60.6861"/>
+			<rect x="0" y="772.338" width="70.8661" height="60.6861" class="st21"/>
+			<text x="16.43" y="784.68" class="st17" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>LM75B <tspan
+						x="4.79" dy="1.2em" class="st8">Temperature </tspan><tspan x="19.1" dy="1.2em" class="st8">Sensor </tspan><tspan
+						x="16.77" dy="1.2em" class="st8">Module</tspan></text>		</g>
+		<g id="shape83-233" v:mID="83" v:groupContext="shape" transform="translate(672.247,-381.356)">
+			<title>Cuadro.222</title>
+			<desc>GY-906 MLX90614 Infrared Temperature Sensor</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="38.9163" cy="797.591" width="77.84" height="70.8661"/>
+			<rect x="0" y="762.158" width="77.8325" height="70.8661" class="st21"/>
+			<text x="19.25" y="772.39" class="st17" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>GY-906 <tspan
+						x="10.58" dy="1.2em" class="st8">MLX90614 </tspan><tspan x="19.6" dy="1.2em" class="st8">Infrared </tspan><tspan
+						x="8.27" dy="1.2em" class="st8">Temperature </tspan><tspan x="22.58" dy="1.2em" class="st8">Sensor</tspan></text>		</g>
+		<g id="shape84-240" v:mID="84" v:groupContext="shape" transform="translate(672.247,-465.204)">
+			<title>Cuadro.223</title>
+			<desc>KY-015 DHT11 Temperature and Humidity Sensor</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="38.9163" cy="797.591" width="77.84" height="70.8661"/>
+			<rect x="0" y="762.158" width="77.8325" height="70.8661" class="st21"/>
+			<text x="19.25" y="772.39" class="st17" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>KY-015 <tspan
+						x="20.59" dy="1.2em" class="st8">DHT11 </tspan><tspan x="8.27" dy="1.2em" class="st8">Temperature </tspan><tspan
+						x="5.75" dy="1.2em" class="st8">and Humidity </tspan><tspan x="22.58" dy="1.2em" class="st8">Sensor </tspan> </text>		</g>
+		<g id="shape85-247" v:mID="85" v:groupContext="shape" transform="translate(545.457,-384.646)">
+			<title>Cuadro.237</title>
+			<desc>AHT10 I2C Temperature and Humidity Sensor</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="38.9163" cy="803.002" width="77.84" height="60.0451"/>
+			<rect x="0" y="772.979" width="77.8325" height="60.0451" class="st21"/>
+			<text x="10.08" y="785" class="st17" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>AHT10 I2C <tspan
+						x="8.27" dy="1.2em" class="st8">Temperature </tspan><tspan x="5.75" dy="1.2em" class="st8">and Humidity </tspan><tspan
+						x="22.58" dy="1.2em" class="st8">Sensor</tspan></text>		</g>
+		<g id="shape86-253" v:mID="86" v:groupContext="shape" transform="translate(441.262,-606.378)">
+			<title>Cuadro.243</title>
+			<desc>TCA9545A Module Multiplexor I2C</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="42.5197" cy="806.449" width="85.04" height="53.1496"/>
+			<rect x="0" y="779.875" width="85.0394" height="53.1496" class="st21"/>
+			<text x="14.19" y="788.45" class="st17" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>TCA9545A <tspan
+						x="23.85" dy="1.2em" class="st8">Module </tspan><tspan x="13.86" dy="1.2em" class="st8">Multiplexor </tspan><tspan
+						x="33.52" dy="1.2em" class="st8">I2C</tspan></text>		</g>
+		<g id="shape87-259" v:mID="87" v:groupContext="shape" transform="translate(551.126,-606.378)">
+			<title>Cuadro.244</title>
+			<desc>Nano ATMEGA328P Board</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="42.5197" cy="806.449" width="85.04" height="53.1496"/>
+			<rect x="0" y="779.875" width="85.0394" height="53.1496" class="st21"/>
+			<text x="29.52" y="795.65" class="st17" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Nano <tspan x="4.52"
+						dy="1.2em" class="st8">ATMEGA328P </tspan><tspan x="27.86" dy="1.2em" class="st8">Board </tspan> </text>		</g>
+		<g id="shape88-264" v:mID="88" v:groupContext="shape" transform="translate(139.223,-51.7597)">
+			<title>Cuadro.284</title>
+			<desc>Reading module MAX-485 Module RS-485 Converter.</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="56.1602" cy="811.985" width="112.33" height="42.0785"/>
+			<rect x="0" y="790.946" width="112.32" height="42.0785" class="st22"/>
+			<text x="16.67" y="801.18" class="st17" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Reading module<v:newlineChar/><tspan
+						x="11" dy="1.2em" class="st8">MAX</tspan>-485 Module <tspan x="10.83" dy="1.2em" class="st8">RS</tspan>-485 Converter.</text>		</g>
+		<g id="shape89-269" v:mID="89" v:groupContext="shape" transform="translate(271.683,-51.7597)">
+			<title>Cuadro.285</title>
+			<desc>Nano ATMEGA328P Board</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="56.1602" cy="811.985" width="112.33" height="42.0785"/>
+			<rect x="0" y="790.946" width="112.32" height="42.0785" class="st22"/>
+			<text x="43.16" y="801.18" class="st17" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Nano <tspan
+						x="18.16" dy="1.2em" class="st8">ATMEGA328P </tspan><tspan x="41.5" dy="1.2em" class="st8">Board </tspan> </text>		</g>
+		<g id="shape90-274" v:mID="90" v:groupContext="shape" transform="translate(139.287,-154.185)">
+			<title>Cuadro.293</title>
+			<desc>Ambient Light Sensor (0-200.000 lux RS485 SEN0644)</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="56.1602" cy="806.449" width="112.33" height="53.1496"/>
+			<rect x="0" y="779.875" width="112.32" height="53.1496" class="st22"/>
+			<text x="20.66" y="789.05" class="st17" v:langID="2058"><v:paragraph v:spLine="-1" v:horizAlign="1"/><v:tabList/>Ambient Light <tspan
+						x="39.83" dy="1em" class="st8">Sensor <v:newlineChar/><v:paragraph v:horizAlign="1"/></tspan><tspan
+						x="20.5" dy="1.15em" class="st8">(0</tspan>-200.000 lux <tspan x="12.99" dy="1.2em" class="st8">RS485 SEN0644)</tspan></text>		</g>
+		<g id="shape91-280" v:mID="91" v:groupContext="shape" transform="translate(405.263,-161.343)">
+			<title>Cuadro.295</title>
+			<desc>Sun sensor (solar radiation ISS-DX, RS485)</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="56.1602" cy="813.607" width="112.33" height="38.8347"/>
+			<rect x="0" y="794.189" width="112.32" height="38.8347" class="st22"/>
+			<text x="29.99" y="804.61" class="st17" v:langID="2058"><v:paragraph v:spLine="-1" v:horizAlign="1"/><v:tabList/>Sun sensor <v:newlineChar/><tspan
+						x="7.5" dy="1em" class="st8">(solar radiation ISS</tspan>-<tspan x="26.16" dy="1em" class="st8">DX, RS485)</tspan></text>		</g>
+		<g id="shape92-285" v:mID="92" v:groupContext="shape" transform="translate(271.683,-154.185)">
+			<title>Cuadro.296</title>
+			<desc>Solar Radiation Sensor (0–1800 W/m², RS485 SEN0640)</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="56.1602" cy="806.449" width="112.33" height="53.1496"/>
+			<rect x="0" y="779.875" width="112.32" height="53.1496" class="st22"/>
+			<text x="18.67" y="791.45" class="st17" v:langID="2058"><v:paragraph v:spLine="-1" v:horizAlign="1"/><v:tabList/>Solar Radiation  <tspan
+						x="39.83" dy="1em" class="st8">Sensor <v:newlineChar/></tspan><tspan x="19.37" dy="1em" class="st8">(0</tspan>–1800 W/m², <tspan
+						x="12.99" dy="1em" class="st8">RS485 SEN0640)</tspan></text>		</g>
+		<g id="shape93-291" v:mID="93" v:groupContext="shape" transform="translate(167.289,-377.907)">
+			<title>Cuadro.331</title>
+			<desc>MAX-485 RS-485 Converter.</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="85.0394" cy="824.538" width="170.08" height="16.972"/>
+			<rect x="0" y="816.052" width="170.079" height="16.972" class="st23"/>
+			<text x="13.21" y="828.14" class="st17" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>MAX-485 RS-485 Converter.</text>		</g>
+		<g id="shape94-294" v:mID="94" v:groupContext="shape" transform="translate(159.523,-454.354)">
+			<title>Cuadro.346</title>
+			<desc>ESP32 DevKitC WROOM</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="85.0394" cy="824.538" width="170.08" height="16.972"/>
+			<rect x="0" y="816.052" width="170.079" height="16.972" class="st23"/>
+			<text x="20.37" y="828.14" class="st17" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>ESP32 DevKitC WROOM  </text>		</g>
+		<g id="shape95-297" v:mID="95" v:groupContext="shape" transform="translate(660.99,-606.378)">
+			<title>Cuadro.348</title>
+			<desc>Sending module MAX-485 Module RS-485 Converter.</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="45.3543" cy="806.449" width="90.71" height="53.1496"/>
+			<rect x="0" y="779.875" width="90.7087" height="53.1496" class="st21"/>
+			<text x="6.19" y="788.45" class="st17" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Sending module<v:newlineChar/><tspan
+						x="20.36" dy="1.2em" class="st8">MAX</tspan>-485 <tspan x="6.85" dy="1.2em" class="st8">Module RS</tspan>-485 <tspan
+						x="19.86" dy="1.2em" class="st8">Converter.</tspan></text>		</g>
+		<g id="shape96-303" v:mID="96" v:groupContext="shape" transform="translate(404.143,-48.8576)">
+			<title>Cuadro.357</title>
+			<desc>Sending module MAX-485 Module RS-485 Converter.</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="53.8583" cy="809.083" width="107.72" height="47.8828"/>
+			<rect x="0" y="785.141" width="107.717" height="47.8828" class="st22"/>
+			<text x="14.69" y="798.28" class="st17" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Sending module<v:newlineChar/><tspan
+						x="8.69" dy="1.2em" class="st8">MAX</tspan>-485 Module <tspan x="8.53" dy="1.2em" class="st8">RS</tspan>-485 Converter.</text>		</g>
+		<g id="shape97-308" v:mID="97" v:groupContext="shape" transform="translate(210.839,-304.401)">
+			<title>Cuadro.364</title>
+			<desc>SD Card</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="35.4331" cy="824.538" width="70.87" height="16.972"/>
+			<rect x="0" y="816.052" width="70.8661" height="16.972" class="st23"/>
+			<text x="14.6" y="828.14" class="st17" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>SD Card</text>		</g>
+		<g id="shape98-311" v:mID="98" v:groupContext="shape" v:layerMember="1" transform="translate(526.301,-625.866)">
+			<title>Conector dinámico.376</title>
+			<path d="M6.18 825.94 L6.54 825.94 L18.28 825.94" class="st24"/>
+		</g>
+		<g id="shape99-320" v:mID="99" v:groupContext="shape" v:layerMember="1" transform="translate(636.165,-625.866)">
+			<title>Conector dinámico.377</title>
+			<path d="M6.18 825.94 L6.54 825.94 L18.28 825.94" class="st24"/>
+		</g>
+		<g id="shape100-327" v:mID="100" v:groupContext="shape" v:layerMember="1" transform="translate(430.978,-486.878)">
+			<title>Conector dinámico.378</title>
+			<path d="M3.89 833.02 L-18.47 833.02 L-18.47 686.95 L3.74 686.95" class="st26"/>
+		</g>
+		<g id="shape101-332" v:mID="101" v:groupContext="shape" v:layerMember="1" transform="translate(430.978,-414.348)">
+			<title>Conector dinámico.379</title>
+			<path d="M3.89 833.02 L-18.47 833.02 L-18.47 614.42 L3.74 614.42" class="st26"/>
+		</g>
+		<g id="shape102-337" v:mID="102" v:groupContext="shape" v:layerMember="1" transform="translate(623.289,-486.878)">
+			<title>Conector dinámico.380</title>
+			<path d="M0 833.02 L25.32 833.02 L25.32 733.24 L-29.64 733.24 L-29.64 720.07" class="st26"/>
+		</g>
+		<g id="shape103-342" v:mID="103" v:groupContext="shape" v:layerMember="1" transform="translate(545.457,-414.669)">
+			<title>Conector dinámico.381</title>
+			<path d="M0 833.02 L-21.42 833.02 L-21.42 661.03 L-61.68 661.03 L-61.68 647.86" class="st26"/>
+		</g>
+		<g id="shape104-347" v:mID="104" v:groupContext="shape" v:layerMember="1" transform="translate(672.247,-416.789)">
+			<title>Conector dinámico.382</title>
+			<path d="M0 833.02 L-29.12 833.02 L-29.12 887.8 L-259.74 887.8 L-259.74 616.86 L-237.53 616.86" class="st26"/>
+		</g>
+		<g id="shape105-352" v:mID="105" v:groupContext="shape" v:layerMember="1" transform="translate(672.247,-500.637)">
+			<title>Conector dinámico.383</title>
+			<path d="M0 833.02 L-23.64 833.02 L-23.64 747 L-78.6 747 L-78.6 733.82" class="st26"/>
+		</g>
+		<g id="shape106-357" v:mID="106" v:groupContext="shape" v:layerMember="1" transform="translate(241.179,-715.712)">
+			<title>Conector dinámico.384</title>
+			<path d="M7.09 826.84 L7.09 826.48 L7.09 817.32" class="st27"/>
+		</g>
+		<g id="shape107-366" v:mID="107" v:groupContext="shape" v:layerMember="1" transform="translate(255.352,-595.276)">
+			<title>Conector dinámico.391</title>
+			<desc>Motor supply</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="21.0593" cy="825.938" width="42.01" height="15.2035"/>
+			<path d="M-7.09 833.02 L-7.09 823.68" class="st29"/>
+			<rect v:rectContext="textBkgnd" x="4.80828" y="822.338" width="32.5022" height="7.20016" class="st31"/>
+			<text x="4.81" y="827.74" class="st32" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Motor supply</text>		</g>
+		<g id="shape108-374" v:mID="108" v:groupContext="shape" v:layerMember="1" transform="translate(194.918,-752.702)">
+			<title>Conector dinámico.393</title>
+			<desc>12VDC</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="-34.4886" cy="986.978" width="30" height="15.2035"/>
+			<path d="M-3.93 833.02 L-70.64 833.02 L-70.64 996.05 L-16.78 996.05" class="st29"/>
+			<rect v:rectContext="textBkgnd" x="-43.988" y="983.378" width="18.9992" height="7.20016" class="st31"/>
+			<text x="-43.99" y="988.78" class="st33" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>12VDC</text>		</g>
+		<g id="shape109-381" v:mID="109" v:groupContext="shape" v:layerMember="1" transform="translate(311.856,-595.667)">
+			<title>Conector dinámico.394</title>
+			<path d="M0 839.9 L59.99 840.21 A2.3622 2.3622 0 0 1 64.71 840.24 L74.72 840.29" class="st29"/>
+		</g>
+		<g id="shape110-386" v:mID="110" v:groupContext="shape" v:layerMember="1" transform="translate(202.492,-154.185)">
+			<title>Conector dinámico.413</title>
+			<path d="M-7.06 833.02 L-7.1 886.83" class="st26"/>
+		</g>
+		<g id="shape111-391" v:mID="111" v:groupContext="shape" v:layerMember="1" transform="translate(461.423,-161.343)">
+			<title>Conector dinámico.415</title>
+			<path d="M0 833.02 L0 853.06 L-266.04 853.06 L-266.04 893.99" class="st26"/>
+		</g>
+		<g id="shape112-396" v:mID="112" v:groupContext="shape" v:layerMember="1" transform="translate(251.543,-65.7123)">
+			<title>Conector dinámico.416</title>
+			<path d="M6.18 825.94 L6.54 825.94 L13.6 825.94" class="st24"/>
+		</g>
+		<g id="shape113-403" v:mID="113" v:groupContext="shape" v:layerMember="1" transform="translate(384.003,-65.7123)">
+			<title>Conector dinámico.417</title>
+			<path d="M6.18 825.94 L6.54 825.94 L13.6 825.94" class="st24"/>
+		</g>
+		<g id="shape114-410" v:mID="114" v:groupContext="shape" v:layerMember="1" transform="translate(248.266,-568.701)">
+			<title>Conector dinámico.418</title>
+			<desc>Regulated supply</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="-41.303" cy="846.134" width="51.34" height="15.2035"/>
+			<path d="M0 833.02 L0 838.96 L-205.71 838.96 L-205.71 1187.45 L-134.78 1187.45" class="st29"/>
+			<rect v:rectContext="textBkgnd" x="-62.2165" y="842.535" width="41.8271" height="7.20016" class="st34"/>
+			<text x="-62.22" y="847.93" class="st32" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Regulated supply</text>		</g>
+		<g id="shape115-417" v:mID="115" v:groupContext="shape" v:layerMember="1" transform="translate(241.179,-568.701)">
+			<title>Conector dinámico.419</title>
+			<path d="M7.09 833.02 L7.09 846.88" class="st29"/>
+		</g>
+		<g id="shape116-422" v:mID="116" v:groupContext="shape" v:layerMember="1" transform="translate(358.533,-351.651)">
+			<title>Conector dinámico.420</title>
+			<desc>RS485 master-slave bus (System environmental data)</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="128.55" cy="884.402" width="146" height="15.2035"/>
+			<path d="M6.18 833.02 L6.54 833.02 L14.74 833.02 L14.74 891.86 L291.59 891.86 A2.3622 2.3622 0 0 1 296.31 891.86 L439.94
+						 891.86 L439.94 1159.36 L99.47 1159.36 L99.47 1142.36" class="st24"/>
+			<rect v:rectContext="textBkgnd" x="60.3043" y="880.802" width="136.491" height="7.20016" class="st31"/>
+			<text x="60.3" y="886.2" class="st35" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>RS485 master-slave bus (System environmental data)</text>		</g>
+		<g id="shape117-431" v:mID="117" v:groupContext="shape" v:layerMember="1" transform="translate(751.699,-632.952)">
+			<title>Conector dinámico.421</title>
+			<desc>RS485 master-slave bus (System solar data)</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="-259.779" cy="1127.01" width="121.33" height="15.2035"/>
+			<path d="M6.18 833.02 L6.54 833.02 L46.15 833.02 L46.15 1132.68 L-364.71 1132.68 L-364.71 983.22 L-386.63 983.22"
+					class="st24"/>
+			<rect v:rectContext="textBkgnd" x="-315.692" y="1123.41" width="111.826" height="7.20016" class="st34"/>
+			<text x="-315.69" y="1128.81" class="st35" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>RS485 master-slave bus (System solar data)</text>		</g>
+		<g id="shape118-440" v:mID="118" v:groupContext="shape" v:layerMember="1" transform="translate(241.359,-428.895)">
+			<title>Conector dinámico.428</title>
+			<path d="M7.09 826.84 L7.09 826.48 L7.09 822.61" class="st24"/>
+		</g>
+		<g id="shape119-447" v:mID="119" v:groupContext="shape" v:layerMember="1" transform="translate(329.602,-462.84)">
+			<title>Conector dinámico.429</title>
+			<path d="M6.18 833.02 L6.54 833.02 L20.03 833.02 L20.03 982.98 L-41.36 982.98" class="st24"/>
+		</g>
+		<g id="shape120-454" v:mID="120" v:groupContext="shape" v:layerMember="1" transform="translate(137.998,-475.764)">
+			<title>Conector dinámico.431</title>
+			<desc>Setup Data USB serial</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="-32.5832" cy="845.04" width="36.67" height="29.6033"/>
+			<path d="M-6.18 826.03 L-6.54 826.03 L-11.77 826.03 L-11.77 825.84 L-60.36 825.84" class="st36"/>
+			<rect v:rectContext="textBkgnd" x="-46.1663" y="834.24" width="27.1664" height="21.5999" class="st31"/>
+			<text x="-39.92" y="839.64" class="st35" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Setup<v:newlineChar/><tspan
+						x="-38.75" dy="1.2em" class="st8">Data<v:newlineChar/></tspan><tspan x="-46.17" dy="1.2em" class="st8">USB serial</tspan></text>		</g>
+		<g id="shape121-463" v:mID="121" v:groupContext="shape" transform="translate(58.6278,-568.701)">
+			<title>Cuadro.432</title>
+			<desc>Energy Supply</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="20.126" cy="819.737" width="40.26" height="26.5748"/>
+			<rect x="0" y="806.449" width="40.2519" height="26.5748" class="st37"/>
+			<text x="7.68" y="817.34" class="st38" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Energy <tspan
+						x="8.12" dy="1.2em" class="st8">Supply</tspan></text>		</g>
+		<g id="shape122-467" v:mID="122" v:groupContext="shape" v:layerMember="1" transform="translate(98.8797,-574.902)">
+			<title>Conector dinámico.433</title>
+			<desc>120VAC</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="55.2357" cy="834.563" width="31.51" height="15.2035"/>
+			<path d="M0 825.94 L79.26 825.94" class="st29"/>
+			<rect v:rectContext="textBkgnd" x="44.2362" y="830.963" width="21.9993" height="7.20016" class="st34"/>
+			<text x="44.24" y="836.36" class="st33" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>120VAC</text>		</g>
+		<g id="shape123-474" v:mID="123" v:groupContext="shape" v:layerMember="1" transform="translate(83.7657,-318.556)">
+			<title>Conector dinámico.435</title>
+			<desc>Output Data CSV data logging</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="31.3544" cy="802.919" width="35.85" height="36.8032"/>
+			<path d="M6.18 825.94 L6.54 825.94 L67.25 825.94" class="st36"/>
+			<rect v:rectContext="textBkgnd" x="18.9354" y="788.519" width="24.8379" height="28.7998" class="st31"/>
+			<text x="22.02" y="793.92" class="st35" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Output <v:newlineChar/><tspan
+						x="25.19" dy="1.2em" class="st8">Data<v:newlineChar/></tspan><tspan x="18.94" dy="1.2em" class="st8">CSV data <v:newlineChar/></tspan><tspan
+						x="22.02" dy="1.2em" class="st8">logging</tspan></text>		</g>
+		<g id="shape124-484" v:mID="124" v:groupContext="shape" transform="translate(56.8366,-474.462)">
+			<title>Cuadro.449</title>
+			<desc>PC</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="10.4016" cy="824.538" width="20.81" height="16.972"/>
+			<rect x="0" y="816.052" width="20.8031" height="16.972" class="st39"/>
+			<text x="5.07" y="826.94" class="st40" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>PC</text>		</g>
+		<g id="shape125-487" v:mID="125" v:groupContext="shape" transform="translate(55.3091,-311.614)">
+			<title>Cuadro.452</title>
+			<desc>PC/HMI</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="14.2283" cy="818.995" width="28.46" height="28.0585"/>
+			<rect x="0" y="804.966" width="28.4567" height="28.0585" class="st39"/>
+			<text x="7.79" y="816.59" class="st40" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>PC/<tspan x="5.79"
+						dy="1.2em" class="st8">HMI</tspan></text>		</g>
+		<g id="shape126-491" v:mID="126" v:groupContext="shape" transform="translate(642.565,-170.102)">
+			<title>Cuadro.500</title>
+			<desc>Processor</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="53.8583" cy="822.911" width="107.72" height="20.2255"/>
+			<rect x="0" y="812.799" width="107.717" height="20.2255" class="st23"/>
+			<text x="30.53" y="826.51" class="st17" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Processor</text>		</g>
+		<g id="shape127-494" v:mID="127" v:groupContext="shape" v:layerMember="1" transform="translate(358.533,-417.202)">
+			<title>Conector dinámico.504</title>
+			<desc>RS485 master-slave bus (System data)</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="127.165" cy="931.103" width="107.17" height="15.2035"/>
+			<path d="M6.18 833.02 L6.54 833.02 L22.97 833.02 L22.97 936.77 L293.95 936.77 L293.95 968.32" class="st24"/>
+			<rect v:rectContext="textBkgnd" x="78.3349" y="927.503" width="97.661" height="7.20016" class="st34"/>
+			<text x="78.33" y="932.9" class="st35" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>RS485 master-slave bus (System data)</text>		</g>
+		<g id="shape128-503" v:mID="128" v:groupContext="shape" v:layerMember="1" transform="translate(327.843,-154.185)">
+			<title>Conector dinámico.506</title>
+			<path d="M0 833.02 L0 845.98 L-132.46 845.98 L-132.46 886.83" class="st26"/>
+		</g>
+		<g id="group129-508" transform="translate(-241.483,695.563) rotate(-90)" v:mID="129" v:groupContext="group">
+			<title>Hoja.129</title>
+			<g id="shape130-509" v:mID="130" v:groupContext="shape" transform="translate(0,-39.6851)">
+				<title>Círculo</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 830.37 A2.6575 2.6575 0 0 1 5.32 830.37 A2.6575 2.6575 0 1 1 0 830.37 Z" class="st41"/>
+			</g>
+			<g id="shape131-511" v:mID="131" v:groupContext="shape" transform="translate(-3.2474E-14,-19.8425)">
+				<title>Círculo.502</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 830.37 A2.6575 2.6575 0 0 1 5.32 830.37 A2.6575 2.6575 0 1 1 -0 830.37 Z" class="st41"/>
+			</g>
+			<g id="shape132-513" v:mID="132" v:groupContext="shape">
+				<title>Círculo.503</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 830.37 A2.6575 2.6575 0 0 1 5.32 830.37 A2.6575 2.6575 0 1 1 -0 830.37 Z" class="st41"/>
+			</g>
+		</g>
+		<g id="shape133-515" v:mID="133" v:groupContext="shape" transform="translate(642.565,-141.936)">
+			<title>Cuadro.511</title>
+			<desc>Sensors</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="53.8583" cy="822.911" width="107.72" height="20.2255"/>
+			<rect x="0" y="812.799" width="107.717" height="20.2255" class="st23"/>
+			<text x="35.19" y="826.51" class="st17" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Sensors</text>		</g>
+		<g id="shape134-518" v:mID="134" v:groupContext="shape" transform="translate(642.565,-113.77)">
+			<title>Cuadro.512</title>
+			<desc>Components</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="53.8583" cy="822.911" width="107.72" height="20.2255"/>
+			<rect x="0" y="812.799" width="107.717" height="20.2255" class="st23"/>
+			<text x="23.52" y="826.51" class="st17" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Components</text>		</g>
+		<g id="shape135-521" v:mID="135" v:groupContext="shape" transform="translate(642.565,-39.4852)">
+			<title>Cuadro.513</title>
+			<desc>Others</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="53.8583" cy="822.911" width="107.72" height="20.2255"/>
+			<rect x="0" y="812.799" width="107.717" height="20.2255" class="st23"/>
+			<text x="37.86" y="826.51" class="st17" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Others</text>		</g>
+		<g id="group136-524" transform="translate(695.094,-76.7354)" v:mID="136" v:groupContext="group">
+			<title>Hoja.136</title>
+			<g id="shape137-525" v:mID="137" v:groupContext="shape" transform="translate(0,-19.8425)">
+				<title>Círculo</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 831.7 A1.32875 1.32875 0 0 1 2.66 831.7 A1.32875 1.32875 0 1 1 0 831.7 Z" class="st41"/>
+			</g>
+			<g id="shape138-527" v:mID="138" v:groupContext="shape" transform="translate(-1.59872E-14,-9.92127)">
+				<title>Círculo.502</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 831.7 A1.32875 1.32875 0 0 1 2.66 831.7 A1.32875 1.32875 0 1 1 0 831.7 Z" class="st41"/>
+			</g>
+			<g id="shape139-529" v:mID="139" v:groupContext="shape">
+				<title>Círculo.503</title>
+				<v:userDefs>
+					<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+				</v:userDefs>
+				<path d="M0 831.7 A1.32875 1.32875 0 0 1 2.66 831.7 A1.32875 1.32875 0 1 1 0 831.7 Z" class="st41"/>
+			</g>
+		</g>
+		<g id="shape140-531" v:mID="140" v:groupContext="shape" v:layerMember="1" transform="translate(608.549,-214.27)">
+			<title>Conector dinámico</title>
+			<path d="M-6.18 833.02 L-6.54 833.02 L-26.33 833.02 L-26.33 765.72 L-566 765.72" class="st42"/>
+		</g>
+		<g id="shape143-537" v:mID="143" v:groupContext="shape" transform="translate(199.602,-619.665)">
+			<title>Cuadro.143</title>
+			<desc>Dual H-bridge Motor drivers</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="45.3543" cy="819.737" width="90.71" height="26.5748"/>
+			<rect x="0" y="806.449" width="90.7087" height="26.5748" class="st16"/>
+			<text x="10.53" y="816.14" class="st17" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Dual H-bridge <tspan
+						x="12.19" dy="1.2em" class="st8">Motor drivers</tspan></text>		</g>
+		<g id="shape157-541" v:mID="157" v:groupContext="shape" v:layerMember="1" transform="translate(343.75,-490.468)">
+			<title>Conector dinámico.157</title>
+			<desc>Encoder feedback/ Tracking control</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="30.4568" cy="669.313" width="32.83" height="36.8032"/>
+			<path d="M7.48 833.02 L7.84 833.02 L30.46 833.02 L30.46 686.19 L17.77 686.19" class="st43"/>
+			<rect v:rectContext="textBkgnd" x="18.7981" y="654.913" width="23.3177" height="28.7998" class="st31"/>
+			<text x="20.46" y="660.31" class="st44" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>Encoder <v:newlineChar/><tspan
+						x="18.8" dy="1.2em" class="st8">feedback/<v:newlineChar/></tspan><tspan x="19.63" dy="1.2em" class="st8">Tracking <v:newlineChar/></tspan><tspan
+						x="21.96" dy="1.2em" class="st8">control</tspan></text>		</g>
+		<g id="shape159-555" v:mID="159" v:groupContext="shape" transform="translate(18.375,-777.845)">
+			<title>Hoja.159</title>
+			<desc>OPEN-ARCHITECTURE EMBEDDED SYSTEM FOR DUAL-AXIS SOLAR TRACKING</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="402.945" cy="814.622" width="805.89" height="36.8038"/>
+			<rect x="0" y="796.22" width="805.89" height="36.8038" class="st45"/>
+			<text x="49.4" y="820.02" class="st46" v:langID="2058"><v:paragraph v:horizAlign="1"/><v:tabList/>OPEN-ARCHITECTURE EMBEDDED SYSTEM FOR DUAL-AXIS SOLAR TRACKING</text>		</g>
+	</g>
+</svg>
